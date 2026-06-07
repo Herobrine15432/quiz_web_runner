@@ -351,6 +351,6 @@ They may contain errors or oversimplifications, especially because they were gen
 
 ## License
 
-No license is currently specified.
+This project is licensed under the MIT License.
 
-Unless a license is added, the repository should be treated as an unlicensed personal project.
+See the LICENSE file for details.
