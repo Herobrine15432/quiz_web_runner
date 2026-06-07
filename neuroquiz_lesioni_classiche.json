@@ -1,0 +1,1857 @@
+{
+  "app": {
+    "title": "NeuroLesioni",
+    "subtitle": "Quiz di neuroanatomia: localizzazione funzionale, fasci, nuclei, aree corticali e sindromi vascolari",
+    "exam": "Neuroanatomia",
+    "version": "1.0.0-lesioni-classiche",
+    "generatedAt": "2026-06-05",
+    "accentColor": "#8b5cf6",
+    "passThreshold": 80,
+    "shuffleOnStart": true,
+    "persistProgress": true,
+    "schemaNotes": {
+      "focus": "Vignette lesionali per individuare sede anatomica, strutture coinvolte e territorio vascolare, non il nome clinico della patologia.",
+      "compatibleWith": "neuroquiz_flashcards.html",
+      "correctIndex": "Indice zero-based della risposta corretta."
+    }
+  },
+  "topics": [
+    {
+      "id": "midollo_vascolare",
+      "name": "Midollo spinale e vascolarizzazione",
+      "description": "Sindrome dell'arteria spinale anteriore, cordoni posteriori, Brown-Séquard, siringomielia e livelli spinali."
+    },
+    {
+      "id": "bulbo",
+      "name": "Bulbo",
+      "description": "Lesioni bulbari mediali e laterali: piramide, lemnisco mediale, XII, nucleo ambiguo, spinotalamico e trigeminale."
+    },
+    {
+      "id": "ponte",
+      "name": "Ponte",
+      "description": "Lesioni pontine con VI, VII, sguardo orizzontale, corticospinale, trigemino e vie cerebellari."
+    },
+    {
+      "id": "mesencefalo",
+      "name": "Mesencefalo",
+      "description": "Lesioni del III nervo, peduncolo cerebrale, nucleo rosso, collicoli, substantia nigra e territorio della cerebrale posteriore."
+    },
+    {
+      "id": "vie_visive",
+      "name": "Vie visive",
+      "description": "Chiasma, tratto ottico, radiazioni ottiche, corteccia calcarina, splenio e aree occipito-temporali."
+    },
+    {
+      "id": "linguaggio_corteccia",
+      "name": "Linguaggio e corteccia dominante",
+      "description": "Broca, Wernicke, fascicolo arcuato, giro angolare, corteccia motoria e territorio dell'arteria cerebrale media."
+    },
+    {
+      "id": "attenzione_limbico_calloso",
+      "name": "Attenzione, limbico e corpo calloso",
+      "description": "Neglect, prosopagnosia, amnesia, fornice, ippocampo, amigdala e disconnessione interemisferica."
+    },
+    {
+      "id": "talamo_capsula_base",
+      "name": "Talamo, capsula interna e nuclei della base",
+      "description": "VPL, VPM, capsula interna, nucleo subtalamico, striato, pallido e sindromi lacunari."
+    },
+    {
+      "id": "territori_corticali",
+      "name": "Territori vascolari corticali",
+      "description": "ACA, ACM, ACP, rami lenticolostriati, territori profondi e correlazione con homunculus e campi visivi."
+    }
+  ],
+  "items": [
+    {
+      "id": "les_mid_001",
+      "type": "multiple",
+      "topicId": "midollo_vascolare",
+      "difficulty": "base",
+      "tags": [
+        "arteria spinale anteriore",
+        "paraplegia",
+        "spinotalamico",
+        "cordoni posteriori"
+      ],
+      "question": "Perdita della sensibilità dolorifica sotto l'ombelico, paraplegia e conservazione della sensibilità epicritica: quale territorio è interessato?",
+      "options": [
+        "Arteria spinale anteriore toracica",
+        "Arterie spinali posteriori",
+        "Arteria cerebellare postero-inferiore",
+        "Arteria cerebrale anteriore"
+      ],
+      "correctIndex": 0,
+      "answer": "Lesione dell'arteria spinale anteriore a livello toracico.",
+      "explanation": "L'arteria spinale anteriore vascolarizza i 2/3 anteriori del midollo: vie corticospinali e sistema anterolaterale. I cordoni posteriori, sede della sensibilità epicritica, sono relativamente risparmiati.",
+      "lesionSite": "Midollo toracico anteriore",
+      "vascularTerritory": "Arteria spinale anteriore",
+      "structuresInvolved": [
+        "tratti corticospinali",
+        "vie spinotalamiche",
+        "risparmio cordoni posteriori"
+      ]
+    },
+    {
+      "id": "les_mid_002",
+      "type": "multiple",
+      "topicId": "midollo_vascolare",
+      "difficulty": "intermedio",
+      "tags": [
+        "Brown-Sequard",
+        "corticospinale",
+        "spinotalamico",
+        "cordoni posteriori"
+      ],
+      "question": "Perdita ipsilaterale di forza e sensibilità epicritica sotto la lesione, con perdita controlaterale di dolore e temperatura: quale emisezione è più probabile?",
+      "options": [
+        "Emisezione midollare ipsilaterale",
+        "Lesione bilaterale dei cordoni posteriori",
+        "Lesione del talamo controlaterale",
+        "Lesione del chiasma ottico"
+      ],
+      "correctIndex": 0,
+      "answer": "Emisezione del midollo dal lato della paresi e della perdita epicritica.",
+      "explanation": "Il corticospinale e i cordoni posteriori sono già organizzati ipsilateralmente nel midollo; la via spinotalamica decussa pochi metameri dopo l'ingresso, quindi il deficit termo-dolorifico è controlaterale.",
+      "lesionSite": "Emimidollo",
+      "vascularTerritory": null,
+      "structuresInvolved": [
+        "fascio corticospinale laterale",
+        "fascicolo gracile/cuneato",
+        "sistema anterolaterale"
+      ]
+    },
+    {
+      "id": "les_mid_003",
+      "type": "multiple",
+      "topicId": "midollo_vascolare",
+      "difficulty": "intermedio",
+      "tags": [
+        "commissura bianca anteriore",
+        "dolore",
+        "temperatura",
+        "siringomielia"
+      ],
+      "question": "Perdita bilaterale sospesa di dolore e temperatura a livello delle spalle e degli arti superiori, con tatto fine conservato: quale sede è coinvolta?",
+      "options": [
+        "Commissura bianca anteriore cervicale",
+        "Fascicolo gracile lombare",
+        "Nucleo VPL del talamo",
+        "Corteccia parietale posteriore destra"
+      ],
+      "correctIndex": 0,
+      "answer": "Lesione centrale cervicale della commissura bianca anteriore.",
+      "explanation": "Le fibre spinotalamiche di secondo neurone decussano nella commissura bianca anteriore. Una lesione centrale può dare perdita termo-dolorifica bilaterale segmentaria con risparmio dei cordoni posteriori.",
+      "lesionSite": "Midollo cervicale centrale",
+      "vascularTerritory": null,
+      "structuresInvolved": [
+        "fibre spinotalamiche decussanti"
+      ]
+    },
+    {
+      "id": "les_mid_004",
+      "type": "multiple",
+      "topicId": "midollo_vascolare",
+      "difficulty": "base",
+      "tags": [
+        "cordoni posteriori",
+        "epicritica",
+        "propriocezione"
+      ],
+      "question": "Perdita di vibrazione, propriocezione cosciente e tatto discriminativo sotto una lesione, con dolore e temperatura conservati: quale sistema è danneggiato?",
+      "options": [
+        "Cordoni posteriori",
+        "Tratto spinotalamico laterale",
+        "Piramidi bulbari",
+        "Nucleo rosso"
+      ],
+      "correctIndex": 0,
+      "answer": "Lesione dei cordoni posteriori.",
+      "explanation": "Il sistema cordoni posteriori-lemnisco mediale trasporta sensibilità epicritica, vibrazione e propriocezione cosciente. Dolore e temperatura decorrono nel sistema anterolaterale.",
+      "lesionSite": "Cordoni posteriori spinali",
+      "vascularTerritory": "Arterie spinali posteriori, se vascolare",
+      "structuresInvolved": [
+        "fascicolo gracile",
+        "fascicolo cuneato"
+      ]
+    },
+    {
+      "id": "les_mid_005",
+      "type": "multiple",
+      "topicId": "midollo_vascolare",
+      "difficulty": "intermedio",
+      "tags": [
+        "motoneurone inferiore",
+        "motoneurone superiore",
+        "midollo"
+      ],
+      "question": "Debolezza flaccida segmentaria a un livello, associata a segni piramidali sotto lo stesso livello: quale combinazione anatomica spiega il quadro?",
+      "options": [
+        "Corno anteriore al livello della lesione più tratto corticospinale discendente",
+        "Solo corteccia motoria primaria",
+        "Solo nucleo VPL",
+        "Solo nervo ottico"
+      ],
+      "correctIndex": 0,
+      "answer": "Lesione del corno anteriore segmentario e del tratto corticospinale.",
+      "explanation": "Il danno del motoneurone inferiore al livello dà paralisi flaccida segmentaria; il danno della via corticospinale produce segni da motoneurone superiore sotto la lesione.",
+      "lesionSite": "Midollo spinale segmentario",
+      "vascularTerritory": null,
+      "structuresInvolved": [
+        "corno anteriore",
+        "tratto corticospinale laterale"
+      ]
+    },
+    {
+      "id": "les_mid_006",
+      "type": "multiple",
+      "topicId": "midollo_vascolare",
+      "difficulty": "avanzato",
+      "tags": [
+        "cordoni posteriori",
+        "decussazione",
+        "propriocezione"
+      ],
+      "question": "Una lesione midollare dorsale destra sopra T6 causa perdita di vibrazione e propriocezione a quale lato del corpo sotto la lesione?",
+      "options": [
+        "Destra",
+        "Sinistra",
+        "Bilaterale simmetrica",
+        "Nessun lato, perché decussa subito"
+      ],
+      "correctIndex": 0,
+      "answer": "Perdita ipsilaterale destra.",
+      "explanation": "Le fibre dei cordoni posteriori ascendono ipsilateralmente nel midollo e decussano solo nel bulbo caudale come fibre arcuate interne.",
+      "lesionSite": "Cordone posteriore destro",
+      "vascularTerritory": null,
+      "structuresInvolved": [
+        "fascicolo gracile/cuneato destro"
+      ]
+    },
+    {
+      "id": "les_mid_007",
+      "type": "multiple",
+      "topicId": "midollo_vascolare",
+      "difficulty": "base",
+      "tags": [
+        "spinotalamico",
+        "dolore",
+        "temperatura"
+      ],
+      "question": "Dolore e temperatura persi a sinistra a partire da alcuni metameri sotto una lesione midollare destra: quale via è coinvolta a destra?",
+      "options": [
+        "Tratto spinotalamico destro",
+        "Cordone posteriore destro",
+        "Tratto corticospinale anteriore sinistro",
+        "Fascicolo arcuato"
+      ],
+      "correctIndex": 0,
+      "answer": "Tratto spinotalamico destro.",
+      "explanation": "Le fibre termo-dolorifiche provenienti dal lato sinistro decussano nel midollo e ascendono nel sistema anterolaterale destro.",
+      "lesionSite": "Funicolo anterolaterale destro",
+      "vascularTerritory": null,
+      "structuresInvolved": [
+        "tratto spinotalamico destro"
+      ]
+    },
+    {
+      "id": "les_bulbo_001",
+      "type": "multiple",
+      "topicId": "bulbo",
+      "difficulty": "base",
+      "tags": [
+        "bulbo mediale",
+        "XII",
+        "lemnisco mediale",
+        "piramide"
+      ],
+      "question": "Deviazione della lingua a sinistra, emiparesi destra e perdita della sensibilità epicritica destra: dove localizzi la lesione?",
+      "options": [
+        "Bulbo mediale sinistro",
+        "Ponte laterale destro",
+        "Mesencefalo dorsale sinistro",
+        "Talamo destro"
+      ],
+      "correctIndex": 0,
+      "answer": "Bulbo mediale sinistro.",
+      "explanation": "La lesione coinvolge fascicoli del XII sinistro, piramide sinistra e lemnisco mediale sinistro. La lingua devia verso il lato della lesione; forza ed epicritica sono controlaterali.",
+      "lesionSite": "Bulbo mediale sinistro",
+      "vascularTerritory": "Arteria spinale anteriore / rami paramediani vertebrali",
+      "structuresInvolved": [
+        "fascicoli XII",
+        "piramide",
+        "lemnisco mediale"
+      ]
+    },
+    {
+      "id": "les_bulbo_002",
+      "type": "multiple",
+      "topicId": "bulbo",
+      "difficulty": "intermedio",
+      "tags": [
+        "bulbo laterale",
+        "nucleo ambiguo",
+        "PICA",
+        "spinotalamico",
+        "trigemino"
+      ],
+      "question": "Disfagia, disfonia, vertigine, atassia ipsilaterale, perdita di dolore e temperatura del volto ipsilaterale e del corpo controlaterale: quale regione è interessata?",
+      "options": [
+        "Bulbo laterale",
+        "Bulbo mediale",
+        "Mesencefalo ventrale",
+        "Capsula interna"
+      ],
+      "correctIndex": 0,
+      "answer": "Bulbo laterale.",
+      "explanation": "Il quadro combina nucleo ambiguo, nuclei vestibolari, peduncolo cerebellare inferiore, tratto/nucleo spinale del V e tratto spinotalamico.",
+      "lesionSite": "Bulbo laterale",
+      "vascularTerritory": "PICA o arteria vertebrale",
+      "structuresInvolved": [
+        "nucleo ambiguo",
+        "nuclei vestibolari",
+        "peduncolo cerebellare inferiore",
+        "tratto spinale del V",
+        "spinotalamico"
+      ]
+    },
+    {
+      "id": "les_bulbo_003",
+      "type": "multiple",
+      "topicId": "bulbo",
+      "difficulty": "intermedio",
+      "tags": [
+        "trigemino spinale",
+        "spinotalamico",
+        "bulbo laterale"
+      ],
+      "question": "Perdita termo-dolorifica del volto destro associata a perdita termo-dolorifica del corpo sinistro: quale lato del bulbo è lesionato?",
+      "options": [
+        "Bulbo laterale destro",
+        "Bulbo laterale sinistro",
+        "Bulbo mediale sinistro",
+        "Talamo sinistro"
+      ],
+      "correctIndex": 0,
+      "answer": "Bulbo laterale destro.",
+      "explanation": "Il tratto/nucleo spinale del trigemino porta dolore e temperatura del volto ipsilaterale; il tratto spinotalamico porta dolore e temperatura del corpo controlaterale.",
+      "lesionSite": "Bulbo laterale destro",
+      "vascularTerritory": "PICA / vertebrale",
+      "structuresInvolved": [
+        "tratto spinale del V destro",
+        "tratto spinotalamico destro"
+      ]
+    },
+    {
+      "id": "les_bulbo_004",
+      "type": "multiple",
+      "topicId": "bulbo",
+      "difficulty": "base",
+      "tags": [
+        "bulbo mediale",
+        "ipoglosso",
+        "piramide"
+      ],
+      "question": "Paralisi della lingua omolaterale con emiparesi controlaterale ma senza deficit del dolore facciale: quale regione è più probabile?",
+      "options": [
+        "Bulbo mediale",
+        "Bulbo laterale",
+        "Ponte dorsolaterale",
+        "Corteccia occipitale"
+      ],
+      "correctIndex": 0,
+      "answer": "Bulbo mediale.",
+      "explanation": "La combinazione XII ipsilaterale e corticospinale controlaterale è tipica di una lesione mediale bulbare; il dolore facciale coinvolgerebbe il tratto spinale del V, più laterale.",
+      "lesionSite": "Bulbo mediale",
+      "vascularTerritory": "Arteria spinale anteriore / rami paramediani",
+      "structuresInvolved": [
+        "fascicoli XII",
+        "piramide"
+      ]
+    },
+    {
+      "id": "les_bulbo_005",
+      "type": "multiple",
+      "topicId": "bulbo",
+      "difficulty": "avanzato",
+      "tags": [
+        "IX",
+        "X",
+        "nucleo ambiguo",
+        "tratto solitario"
+      ],
+      "question": "Perdita del gusto e sensibilità viscerale faringea, disfagia e abolizione del riflesso del vomito sul lato della lesione: quali nuclei/fibre sono più rilevanti?",
+      "options": [
+        "Nucleo ambiguo e nucleo del tratto solitario",
+        "Nucleo rosso e substantia nigra",
+        "Corpo genicolato laterale e pulvinar",
+        "Nucleo caudato e putamen"
+      ],
+      "correctIndex": 0,
+      "answer": "Nucleo ambiguo e nucleo del tratto solitario.",
+      "explanation": "Il nucleo ambiguo contribuisce alla motricità branchiale di IX-X; il nucleo del tratto solitario riceve afferenze gustative e viscerali.",
+      "lesionSite": "Bulbo dorsolaterale",
+      "vascularTerritory": "PICA / vertebrale",
+      "structuresInvolved": [
+        "nucleo ambiguo",
+        "nucleo del tratto solitario"
+      ]
+    },
+    {
+      "id": "les_bulbo_006",
+      "type": "multiple",
+      "topicId": "bulbo",
+      "difficulty": "intermedio",
+      "tags": [
+        "atassia",
+        "vestibolare",
+        "bulbo laterale"
+      ],
+      "question": "Atassia ipsilaterale degli arti, nausea e vertigine senza emiparesi importante: quale territorio bulbare è più coerente?",
+      "options": [
+        "Bulbo laterale",
+        "Bulbo mediale",
+        "Capsula interna posteriore",
+        "Corteccia frontale mediale"
+      ],
+      "correctIndex": 0,
+      "answer": "Bulbo laterale.",
+      "explanation": "Il bulbo laterale contiene nuclei vestibolari e connessioni cerebellari, mentre la piramide corticospinale è mediale.",
+      "lesionSite": "Bulbo laterale",
+      "vascularTerritory": "PICA / vertebrale",
+      "structuresInvolved": [
+        "nuclei vestibolari",
+        "peduncolo cerebellare inferiore"
+      ]
+    },
+    {
+      "id": "les_ponte_001",
+      "type": "multiple",
+      "topicId": "ponte",
+      "difficulty": "base",
+      "tags": [
+        "ponte",
+        "VI",
+        "VII",
+        "corticospinale"
+      ],
+      "question": "Incapacità di abdurre l'occhio destro, paralisi facciale destra ed emiparesi sinistra: dove localizzi la lesione?",
+      "options": [
+        "Ponte destro",
+        "Bulbo sinistro",
+        "Mesencefalo sinistro",
+        "Corteccia parietale destra"
+      ],
+      "correctIndex": 0,
+      "answer": "Ponte destro.",
+      "explanation": "Sono coinvolti VI destro, VII destro e fascio corticospinale destro prima della decussazione piramidale; il deficit motorio corporeo è quindi controlaterale.",
+      "lesionSite": "Ponte destro",
+      "vascularTerritory": "Rami paramediani basilari",
+      "structuresInvolved": [
+        "nucleo/fascicoli VI",
+        "nucleo/fascicoli VII",
+        "tratto corticospinale"
+      ]
+    },
+    {
+      "id": "les_ponte_002",
+      "type": "multiple",
+      "topicId": "ponte",
+      "difficulty": "base",
+      "tags": [
+        "sguardo orizzontale",
+        "PPRF",
+        "VI",
+        "VII"
+      ],
+      "question": "Il paziente non riesce a volgere lo sguardo verso destra, ha paralisi facciale destra ed emiparesi sinistra: quale sede è interessata?",
+      "options": [
+        "Ponte destro dorsale/paramediano",
+        "Ponte sinistro",
+        "Bulbo laterale destro",
+        "Talamo sinistro"
+      ],
+      "correctIndex": 0,
+      "answer": "Ponte destro dorsale/paramediano.",
+      "explanation": "La lesione del centro dello sguardo orizzontale pontino o del nucleo VI impedisce lo sguardo verso il lato della lesione; VII e corticospinale spiegano paralisi facciale ipsilaterale ed emiparesi controlaterale.",
+      "lesionSite": "Ponte destro",
+      "vascularTerritory": "Rami paramediani basilari",
+      "structuresInvolved": [
+        "PPRF/nucleo VI",
+        "fibre VII",
+        "tratto corticospinale"
+      ]
+    },
+    {
+      "id": "les_ponte_003",
+      "type": "multiple",
+      "topicId": "ponte",
+      "difficulty": "intermedio",
+      "tags": [
+        "VII",
+        "faciale",
+        "gusto",
+        "ponte"
+      ],
+      "question": "Paralisi facciale periferica sinistra associata a perdita di gusto dei due terzi anteriori della lingua sinistra: quale struttura è coinvolta?",
+      "options": [
+        "Nervo/fascicoli del VII a sinistra nel ponte",
+        "Area di Broca destra",
+        "Nucleo ipoglosso destro",
+        "Chiasma ottico"
+      ],
+      "correctIndex": 0,
+      "answer": "Fascicoli o nucleo del nervo faciale sinistro nel ponte.",
+      "explanation": "Il VII contiene componente motoria per la mimica e fibre gustative tramite la corda del timpano. Una lesione periferica o nucleare dà paralisi facciale omolaterale completa.",
+      "lesionSite": "Ponte caudale sinistro",
+      "vascularTerritory": "AICA / rami pontini",
+      "structuresInvolved": [
+        "nucleo/fascicoli VII"
+      ]
+    },
+    {
+      "id": "les_ponte_004",
+      "type": "multiple",
+      "topicId": "ponte",
+      "difficulty": "intermedio",
+      "tags": [
+        "arteria labirintica",
+        "ipoacusia",
+        "vertigine",
+        "AICA"
+      ],
+      "question": "Ipoacusia neurosensoriale improvvisa destra, vertigine e acufene: quale vaso è più verosimilmente coinvolto?",
+      "options": [
+        "Arteria labirintica destra",
+        "Arteria cerebrale anteriore sinistra",
+        "Arteria spinale anteriore",
+        "Arteria comunicante anteriore"
+      ],
+      "correctIndex": 0,
+      "answer": "Arteria labirintica destra.",
+      "explanation": "L'arteria labirintica irrora orecchio interno e può originare dall'AICA o dalla basilare. Il quadro è cocleo-vestibolare periferico acuto.",
+      "lesionSite": "Orecchio interno / ingresso VIII",
+      "vascularTerritory": "Arteria labirintica, spesso ramo AICA o basilare",
+      "structuresInvolved": [
+        "coclea",
+        "apparato vestibolare",
+        "VIII"
+      ]
+    },
+    {
+      "id": "les_ponte_005",
+      "type": "multiple",
+      "topicId": "ponte",
+      "difficulty": "avanzato",
+      "tags": [
+        "ponte ventrale",
+        "corticospinale",
+        "locked-in"
+      ],
+      "question": "Tetraplegia con coscienza conservata e movimenti verticali oculari relativamente preservati: quale regione è lesionata?",
+      "options": [
+        "Base del ponte bilateralmente",
+        "Bulbo laterale destro",
+        "Talamo VPL sinistro",
+        "Corteccia occipitale bilaterale"
+      ],
+      "correctIndex": 0,
+      "answer": "Base del ponte bilateralmente.",
+      "explanation": "La lesione ventrale pontina bilaterale interrompe vie corticospinali e corticobulbari, risparmiando relativamente sistemi di vigilanza e controllo verticale dello sguardo mesencefalico.",
+      "lesionSite": "Ponte ventrale bilaterale",
+      "vascularTerritory": "Arteria basilare / rami pontini",
+      "structuresInvolved": [
+        "vie corticospinali",
+        "vie corticobulbari"
+      ]
+    },
+    {
+      "id": "les_ponte_006",
+      "type": "multiple",
+      "topicId": "ponte",
+      "difficulty": "intermedio",
+      "tags": [
+        "trigemino",
+        "ponte laterale",
+        "masticazione"
+      ],
+      "question": "Perdita della sensibilità del volto ipsilaterale con debolezza dei muscoli masticatori ipsilaterali: quale livello del tronco è più probabile?",
+      "options": [
+        "Ponte laterale",
+        "Bulbo mediale",
+        "Mesencefalo dorsale",
+        "Midollo sacrale"
+      ],
+      "correctIndex": 0,
+      "answer": "Ponte laterale.",
+      "explanation": "Il ponte contiene nuclei sensitivi principali e motori del trigemino. La componente masticatoria è del V3.",
+      "lesionSite": "Ponte laterale",
+      "vascularTerritory": "Rami AICA/SCA a seconda del livello",
+      "structuresInvolved": [
+        "nucleo sensitivo principale del V",
+        "nucleo motore del V"
+      ]
+    },
+    {
+      "id": "les_ponte_007",
+      "type": "multiple",
+      "topicId": "ponte",
+      "difficulty": "avanzato",
+      "tags": [
+        "PPRF",
+        "sguardo orizzontale",
+        "ponte"
+      ],
+      "question": "Paralisi dello sguardo coniugato verso sinistra senza paralisi isolata del retto laterale: quale struttura pontina sinistra è più direttamente coinvolta?",
+      "options": [
+        "Formazione reticolare paramediana pontina",
+        "Nucleo del tratto solitario",
+        "Nucleo rosso",
+        "Nucleo subtalamico"
+      ],
+      "correctIndex": 0,
+      "answer": "Formazione reticolare paramediana pontina sinistra.",
+      "explanation": "La PPRF coordina lo sguardo orizzontale verso il lato omolaterale attraverso il nucleo del VI e connessioni internucleari.",
+      "lesionSite": "Ponte paramediano sinistro",
+      "vascularTerritory": "Rami paramediani basilari",
+      "structuresInvolved": [
+        "PPRF"
+      ]
+    },
+    {
+      "id": "les_mes_001",
+      "type": "multiple",
+      "topicId": "mesencefalo",
+      "difficulty": "base",
+      "tags": [
+        "III",
+        "peduncolo cerebrale",
+        "mesencefalo",
+        "PCA"
+      ],
+      "question": "Ptosi, midriasi, occhio deviato in basso e lateralmente a sinistra, con emiparesi destra: quale sede è coinvolta?",
+      "options": [
+        "Mesencefalo sinistro ventrale",
+        "Mesencefalo destro ventrale",
+        "Ponte destro",
+        "Bulbo laterale sinistro"
+      ],
+      "correctIndex": 0,
+      "answer": "Mesencefalo sinistro ventrale.",
+      "explanation": "Il III sinistro spiega ptosi, midriasi e deviazione dell'occhio; il peduncolo cerebrale sinistro contiene vie corticospinali dirette all'emicorpo destro.",
+      "lesionSite": "Mesencefalo ventrale sinistro",
+      "vascularTerritory": "Rami della cerebrale posteriore / comunicante posteriore / basilare distale",
+      "structuresInvolved": [
+        "fascicoli III",
+        "fibre parasimpatiche del III",
+        "tratto corticospinale nel peduncolo"
+      ]
+    },
+    {
+      "id": "les_mes_002",
+      "type": "multiple",
+      "topicId": "mesencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "nucleo rosso",
+        "III",
+        "tremore intenzionale"
+      ],
+      "question": "Paralisi del III nervo cranico sinistro associata a tremore intenzionale e movimenti coreo-atetosici dell'emicorpo destro: quale struttura mesencefalica è coinvolta?",
+      "options": [
+        "Nucleo rosso sinistro",
+        "Nucleo ambiguo destro",
+        "VPL destro",
+        "PPRF sinistra"
+      ],
+      "correctIndex": 0,
+      "answer": "Nucleo rosso sinistro, con coinvolgimento delle fibre del III.",
+      "explanation": "Il nucleo rosso partecipa ai circuiti cerebello-rubro-talamici; il III è omolaterale, mentre i segni motori anomali sono controlaterali.",
+      "lesionSite": "Tegmento mesencefalico sinistro",
+      "vascularTerritory": "Rami perforanti della cerebrale posteriore / basilare distale",
+      "structuresInvolved": [
+        "nucleo rosso",
+        "fascicoli III"
+      ]
+    },
+    {
+      "id": "les_mes_003",
+      "type": "multiple",
+      "topicId": "mesencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "pretectum",
+        "sguardo verticale",
+        "mesencefalo dorsale"
+      ],
+      "question": "Deficit di convergenza, alterazione dello sguardo verticale e pupille con risposta alla luce alterata: quale regione è più probabile?",
+      "options": [
+        "Tetto/pretectum mesencefalico dorsale",
+        "Bulbo mediale",
+        "Ponte ventrale",
+        "Capsula interna"
+      ],
+      "correctIndex": 0,
+      "answer": "Regione dorsale mesencefalica/pretectale.",
+      "explanation": "Le strutture dorsali del mesencefalo partecipano ai riflessi pupillari e al controllo dello sguardo verticale.",
+      "lesionSite": "Mesencefalo dorsale",
+      "vascularTerritory": "Rami della cerebrale posteriore / arterie coroidali posteriori",
+      "structuresInvolved": [
+        "area pretectale",
+        "collicolo superiore",
+        "commissura posteriore"
+      ]
+    },
+    {
+      "id": "les_mes_004",
+      "type": "multiple",
+      "topicId": "mesencefalo",
+      "difficulty": "base",
+      "tags": [
+        "peduncolo cerebrale",
+        "III",
+        "corticospinale"
+      ],
+      "question": "Emiparesi destra pura associata a paralisi del III sinistro: quale lato del peduncolo cerebrale è coinvolto?",
+      "options": [
+        "Sinistro",
+        "Destro",
+        "Bilaterale",
+        "Nessuno, è una lesione midollare"
+      ],
+      "correctIndex": 0,
+      "answer": "Peduncolo cerebrale sinistro.",
+      "explanation": "Le fibre corticospinali nel peduncolo sinistro controllano l'emicorpo destro; il III emerge omolateralmente dal mesencefalo.",
+      "lesionSite": "Mesencefalo ventrale sinistro",
+      "vascularTerritory": "Rami perforanti della PCA/basilare distale",
+      "structuresInvolved": [
+        "fascicoli III",
+        "crus cerebri"
+      ]
+    },
+    {
+      "id": "les_mes_005",
+      "type": "multiple",
+      "topicId": "mesencefalo",
+      "difficulty": "avanzato",
+      "tags": [
+        "substantia nigra",
+        "dopamina",
+        "nuclei della base"
+      ],
+      "question": "Tremore, rigidità e bradicinesia controlaterali dopo lesione focale del mesencefalo: quale struttura dopaminergica è più rilevante?",
+      "options": [
+        "Substantia nigra pars compacta",
+        "Nucleo del tratto solitario",
+        "Nucleo dentato",
+        "Nucleo gracile"
+      ],
+      "correctIndex": 0,
+      "answer": "Substantia nigra pars compacta.",
+      "explanation": "La substantia nigra pars compacta modula lo striato con dopamina; la sua perdita altera i circuiti dei nuclei della base.",
+      "lesionSite": "Mesencefalo",
+      "vascularTerritory": "Rami perforanti mesencefalici",
+      "structuresInvolved": [
+        "substantia nigra pars compacta"
+      ]
+    },
+    {
+      "id": "les_mes_006",
+      "type": "multiple",
+      "topicId": "mesencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "riflesso pupillare",
+        "II",
+        "pretectum"
+      ],
+      "question": "Perdita del riflesso fotomotore diretto e consensuale quando si illumina l'occhio sinistro, ma risposta conservata illuminando il destro: quale tratto è interrotto?",
+      "options": [
+        "Via afferente sinistra del II nervo",
+        "Fibre efferenti parasimpatiche del III destro",
+        "Nucleo ambiguo sinistro",
+        "Tratto corticospinale destro"
+      ],
+      "correctIndex": 0,
+      "answer": "Via afferente sinistra del nervo ottico.",
+      "explanation": "Se l'afferenza ottica sinistra è lesionata, lo stimolo luminoso non raggiunge bilateralmente i nuclei di Edinger-Westphal; illuminando il lato sano, entrambe le pupille possono reagire.",
+      "lesionSite": "Via ottica afferente sinistra",
+      "vascularTerritory": null,
+      "structuresInvolved": [
+        "nervo ottico sinistro",
+        "area pretectale"
+      ]
+    },
+    {
+      "id": "les_vis_001",
+      "type": "multiple",
+      "topicId": "vie_visive",
+      "difficulty": "base",
+      "tags": [
+        "chiasma",
+        "emianopsia bitemporale",
+        "ipofisi"
+      ],
+      "question": "Emianopsia bitemporale in un paziente con massa ipofisaria: quale struttura è compressa?",
+      "options": [
+        "Chiasma ottico",
+        "Tratto ottico destro",
+        "Radiazione ottica sinistra",
+        "Corteccia calcarina destra"
+      ],
+      "correctIndex": 0,
+      "answer": "Chiasma ottico.",
+      "explanation": "Nel chiasma decussano le fibre delle emiretine nasali, che rappresentano i campi visivi temporali. Una compressione mediana produce emianopsia bitemporale.",
+      "lesionSite": "Chiasma ottico",
+      "vascularTerritory": null,
+      "structuresInvolved": [
+        "fibre retiniche nasali decussanti"
+      ]
+    },
+    {
+      "id": "les_vis_002",
+      "type": "multiple",
+      "topicId": "vie_visive",
+      "difficulty": "base",
+      "tags": [
+        "emianopsia omonima",
+        "tratto ottico",
+        "corteccia visiva"
+      ],
+      "question": "Emianopsia omonima destra: quale lato della via visiva retrochiasmatica è lesionato?",
+      "options": [
+        "Sinistro",
+        "Destro",
+        "Bilaterale",
+        "Nessuno, solo retina destra"
+      ],
+      "correctIndex": 0,
+      "answer": "Via visiva retrochiasmatica sinistra.",
+      "explanation": "Dopo il chiasma, ogni lato della via visiva rappresenta il campo visivo controlaterale.",
+      "lesionSite": "Tratto ottico/radiazioni/corteccia visiva sinistra",
+      "vascularTerritory": "ACP se corticale occipitale",
+      "structuresInvolved": [
+        "via visiva retrochiasmatica sinistra"
+      ]
+    },
+    {
+      "id": "les_vis_003",
+      "type": "multiple",
+      "topicId": "vie_visive",
+      "difficulty": "intermedio",
+      "tags": [
+        "ansa di Meyer",
+        "lobo temporale",
+        "quadrantanopsia superiore"
+      ],
+      "question": "Quadrantanopsia superiore destra: quale porzione delle radiazioni ottiche è più probabilmente lesionata?",
+      "options": [
+        "Ansa di Meyer sinistra nel lobo temporale",
+        "Radiazioni parietali destre",
+        "Chiasma ottico centrale",
+        "Nervo ottico destro"
+      ],
+      "correctIndex": 0,
+      "answer": "Ansa di Meyer sinistra nel lobo temporale.",
+      "explanation": "L'ansa di Meyer trasporta informazioni del campo visivo superiore controlaterale. Una lesione temporale sinistra causa quadrantanopsia superiore destra.",
+      "lesionSite": "Lobo temporale sinistro",
+      "vascularTerritory": "Rami inferiori ACM / ACP a seconda del territorio",
+      "structuresInvolved": [
+        "radiazioni ottiche temporali"
+      ]
+    },
+    {
+      "id": "les_vis_004",
+      "type": "multiple",
+      "topicId": "vie_visive",
+      "difficulty": "intermedio",
+      "tags": [
+        "radiazioni ottiche",
+        "parietale",
+        "quadrantanopsia inferiore"
+      ],
+      "question": "Quadrantanopsia inferiore destra: quale sede è più coerente?",
+      "options": [
+        "Radiazioni ottiche parietali sinistre",
+        "Ansa di Meyer destra",
+        "Chiasma ottico",
+        "Nervo ottico sinistro"
+      ],
+      "correctIndex": 0,
+      "answer": "Radiazioni ottiche parietali sinistre.",
+      "explanation": "Le fibre parietali delle radiazioni ottiche rappresentano in modo prevalente il campo visivo inferiore controlaterale.",
+      "lesionSite": "Lobo parietale sinistro",
+      "vascularTerritory": "Rami superiori ACM / ACP",
+      "structuresInvolved": [
+        "radiazioni ottiche parietali sinistre"
+      ]
+    },
+    {
+      "id": "les_vis_005",
+      "type": "multiple",
+      "topicId": "vie_visive",
+      "difficulty": "intermedio",
+      "tags": [
+        "ACP",
+        "corteccia visiva",
+        "risparmio maculare"
+      ],
+      "question": "Emianopsia omonima destra con risparmio maculare: quale territorio vascolare corticale è più probabile?",
+      "options": [
+        "Arteria cerebrale posteriore sinistra",
+        "Arteria cerebrale media destra",
+        "Arteria spinale anteriore",
+        "Arteria labirintica"
+      ],
+      "correctIndex": 0,
+      "answer": "Arteria cerebrale posteriore sinistra.",
+      "explanation": "La corteccia visiva primaria sinistra rappresenta il campo visivo destro. Il risparmio maculare può dipendere da doppia vascolarizzazione o rappresentazione corticale ampia del polo occipitale.",
+      "lesionSite": "Corteccia calcarina sinistra",
+      "vascularTerritory": "Arteria cerebrale posteriore sinistra",
+      "structuresInvolved": [
+        "corteccia visiva primaria"
+      ]
+    },
+    {
+      "id": "les_vis_006",
+      "type": "multiple",
+      "topicId": "vie_visive",
+      "difficulty": "avanzato",
+      "tags": [
+        "alessia senza agrafia",
+        "splenio",
+        "ACP"
+      ],
+      "question": "Un paziente legge male parole intere ma copia e scrive; presenta emianopsia omonima destra. Quali strutture sono coinvolte?",
+      "options": [
+        "Corteccia occipitale sinistra e splenio del corpo calloso",
+        "Area di Broca e capsula interna",
+        "Nucleo VPL e VPM",
+        "Nucleo subtalamico e pallido esterno"
+      ],
+      "correctIndex": 0,
+      "answer": "Corteccia occipitale sinistra e splenio del corpo calloso.",
+      "explanation": "L'informazione visiva dal campo destro è persa per la lesione occipitale sinistra; quella dal campo sinistro arriva all'occipitale destro ma non raggiunge le aree linguistiche sinistre se lo splenio è interrotto.",
+      "lesionSite": "Occipitale sinistro + splenio",
+      "vascularTerritory": "Arteria cerebrale posteriore sinistra",
+      "structuresInvolved": [
+        "corteccia visiva sinistra",
+        "splenio del corpo calloso"
+      ]
+    },
+    {
+      "id": "les_vis_007",
+      "type": "multiple",
+      "topicId": "vie_visive",
+      "difficulty": "intermedio",
+      "tags": [
+        "prosopagnosia",
+        "giro fusiforme",
+        "via ventrale"
+      ],
+      "question": "Non riconosce i volti familiari ma riconosce gli oggetti e identifica le persone dalla voce: quale sede è più probabile?",
+      "options": [
+        "Giro fusiforme destro",
+        "Area di Broca sinistra",
+        "Nucleo ipoglosso destro",
+        "VPL sinistro"
+      ],
+      "correctIndex": 0,
+      "answer": "Giro fusiforme destro.",
+      "explanation": "La regione occipito-temporale, in particolare fusiforme destro, è cruciale per il riconoscimento dei volti.",
+      "lesionSite": "Corteccia occipito-temporale destra",
+      "vascularTerritory": "Rami ACP / temporo-occipitali",
+      "structuresInvolved": [
+        "giro fusiforme destro"
+      ]
+    },
+    {
+      "id": "les_vis_008",
+      "type": "multiple",
+      "topicId": "vie_visive",
+      "difficulty": "avanzato",
+      "tags": [
+        "agnosia visiva",
+        "via ventrale",
+        "temporale"
+      ],
+      "question": "Incapacità di riconoscere oggetti visivamente con riconoscimento conservato al tatto: quale via corticale è più interessata?",
+      "options": [
+        "Via ventrale occipito-temporale",
+        "Via dorsale parieto-frontale",
+        "Fascicolo corticospinale",
+        "Lemnisco mediale"
+      ],
+      "correctIndex": 0,
+      "answer": "Via ventrale occipito-temporale.",
+      "explanation": "La via ventrale, detta via del “cosa”, sostiene il riconoscimento visivo degli oggetti.",
+      "lesionSite": "Corteccia occipito-temporale",
+      "vascularTerritory": "Rami ACP/ACM temporali",
+      "structuresInvolved": [
+        "corteccia associativa visiva ventrale"
+      ]
+    },
+    {
+      "id": "les_lang_001",
+      "type": "multiple",
+      "topicId": "linguaggio_corteccia",
+      "difficulty": "base",
+      "tags": [
+        "Broca",
+        "area 44",
+        "linguaggio",
+        "ACM"
+      ],
+      "question": "Eloquio stentato, telegrafico, con comprensione relativamente conservata: quale area è lesionata?",
+      "options": [
+        "Area di Broca nel giro frontale inferiore dell'emisfero dominante",
+        "Area di Wernicke nel temporale posteriore destro",
+        "Corteccia visiva primaria",
+        "Giro fusiforme destro"
+      ],
+      "correctIndex": 0,
+      "answer": "Area di Broca nell'emisfero dominante, di solito sinistro.",
+      "explanation": "L'area di Broca è coinvolta nella programmazione/espressione del linguaggio. Il deficit è non fluente con comprensione relativamente preservata.",
+      "lesionSite": "Giro frontale inferiore sinistro dominante",
+      "vascularTerritory": "Divisione superiore dell'arteria cerebrale media sinistra",
+      "structuresInvolved": [
+        "area 44/45"
+      ]
+    },
+    {
+      "id": "les_lang_002",
+      "type": "multiple",
+      "topicId": "linguaggio_corteccia",
+      "difficulty": "base",
+      "tags": [
+        "Wernicke",
+        "area 22",
+        "linguaggio",
+        "ACM"
+      ],
+      "question": "Eloquio fluente con parole inventate e grave deficit di comprensione: quale area è coinvolta?",
+      "options": [
+        "Area di Wernicke nell'emisfero dominante",
+        "Area motoria primaria mediale",
+        "Nucleo caudato destro",
+        "Corno anteriore midollare"
+      ],
+      "correctIndex": 0,
+      "answer": "Area di Wernicke nell'emisfero dominante, di solito sinistro.",
+      "explanation": "L'area di Wernicke, nella regione temporale posteriore dominante, sostiene la comprensione del linguaggio.",
+      "lesionSite": "Temporale posteriore sinistro dominante",
+      "vascularTerritory": "Divisione inferiore dell'arteria cerebrale media sinistra",
+      "structuresInvolved": [
+        "area 22"
+      ]
+    },
+    {
+      "id": "les_lang_003",
+      "type": "multiple",
+      "topicId": "linguaggio_corteccia",
+      "difficulty": "intermedio",
+      "tags": [
+        "fascicolo arcuato",
+        "ripetizione",
+        "disconnessione"
+      ],
+      "question": "Eloquio fluente, comprensione quasi normale, ma ripetizione di frasi marcatamente compromessa: quale struttura è interrotta?",
+      "options": [
+        "Fascicolo arcuato dell'emisfero dominante",
+        "Corpo genicolato laterale",
+        "Nucleo ambiguo",
+        "Tratto spinotalamico"
+      ],
+      "correctIndex": 0,
+      "answer": "Fascicolo arcuato dell'emisfero dominante.",
+      "explanation": "Il fascicolo arcuato connette aree posteriori di comprensione linguistica con aree frontali di produzione; la disconnessione compromette la ripetizione.",
+      "lesionSite": "Sostanza bianca perisilviana sinistra dominante",
+      "vascularTerritory": "Rami ACM",
+      "structuresInvolved": [
+        "fascicolo arcuato"
+      ]
+    },
+    {
+      "id": "les_lang_004",
+      "type": "multiple",
+      "topicId": "linguaggio_corteccia",
+      "difficulty": "intermedio",
+      "tags": [
+        "linguaggio globale",
+        "ACM",
+        "dominante"
+      ],
+      "question": "Assenza di eloquio utile, mancata comprensione e impossibilità di ripetere: quale territorio è più esteso?",
+      "options": [
+        "Ampio territorio perisilviano dell'arteria cerebrale media dominante",
+        "Solo splenio del corpo calloso",
+        "Solo giro fusiforme destro",
+        "Solo arteria spinale anteriore"
+      ],
+      "correctIndex": 0,
+      "answer": "Ampia lesione perisilviana dell'emisfero dominante, tipicamente territorio ACM sinistro.",
+      "explanation": "Il quadro richiede compromissione combinata di produzione, comprensione e connessioni linguistiche.",
+      "lesionSite": "Corteccia perisilviana dominante",
+      "vascularTerritory": "Arteria cerebrale media sinistra ampia",
+      "structuresInvolved": [
+        "Broca",
+        "Wernicke",
+        "fascicolo arcuato"
+      ]
+    },
+    {
+      "id": "les_lang_005",
+      "type": "multiple",
+      "topicId": "linguaggio_corteccia",
+      "difficulty": "intermedio",
+      "tags": [
+        "ACM",
+        "Broca",
+        "faccio-brachiale"
+      ],
+      "question": "Emiparesi faccio-brachiale destra associata ad afasia di Broca: quale vaso è compromesso?",
+      "options": [
+        "Arteria cerebrale media sinistra, divisione superiore",
+        "Arteria cerebrale anteriore destra",
+        "Arteria cerebrale posteriore destra",
+        "Arteria spinale posteriore"
+      ],
+      "correctIndex": 0,
+      "answer": "Arteria cerebrale media sinistra, soprattutto divisione superiore.",
+      "explanation": "La ACM irrora la superficie laterale frontale e parietale, inclusa rappresentazione facio-brachiale e area di Broca nell'emisfero dominante.",
+      "lesionSite": "Frontale laterale sinistro dominante",
+      "vascularTerritory": "Arteria cerebrale media sinistra",
+      "structuresInvolved": [
+        "giro frontale inferiore",
+        "corteccia motoria faccia/braccio"
+      ]
+    },
+    {
+      "id": "les_lang_006",
+      "type": "multiple",
+      "topicId": "linguaggio_corteccia",
+      "difficulty": "avanzato",
+      "tags": [
+        "giro angolare",
+        "parietale dominante",
+        "lettura",
+        "scrittura"
+      ],
+      "question": "Il paziente comprende e parla spontaneamente, ma non denomina oggetti e ha difficoltà con lettura/scrittura e calcolo: quale regione dominante è sospetta?",
+      "options": [
+        "Lobulo parietale inferiore / giro angolare dominante",
+        "Bulbo laterale",
+        "Nucleo rosso",
+        "Corno anteriore sacrale"
+      ],
+      "correctIndex": 0,
+      "answer": "Lobulo parietale inferiore, soprattutto giro angolare dell'emisfero dominante.",
+      "explanation": "Il giro angolare integra informazioni visive, linguistiche e simboliche; la sua lesione può alterare lettura, scrittura, calcolo e denominazione.",
+      "lesionSite": "Parietale inferiore sinistro dominante",
+      "vascularTerritory": "Rami posteriori ACM / giunzione ACP-ACM",
+      "structuresInvolved": [
+        "giro angolare",
+        "lobulo parietale inferiore"
+      ]
+    },
+    {
+      "id": "les_lang_007",
+      "type": "multiple",
+      "topicId": "linguaggio_corteccia",
+      "difficulty": "base",
+      "tags": [
+        "homunculus",
+        "ACM",
+        "faccio-brachiale"
+      ],
+      "question": "Debolezza prevalente di faccia e arto superiore destri con gamba relativamente risparmiata: quale regione corticale è ischemica?",
+      "options": [
+        "Corteccia motoria laterale sinistra, territorio ACM",
+        "Corteccia motoria mediale destra, territorio ACA",
+        "Corteccia occipitale destra, territorio ACP",
+        "Bulbo laterale sinistro"
+      ],
+      "correctIndex": 0,
+      "answer": "Corteccia motoria laterale sinistra nel territorio dell'arteria cerebrale media.",
+      "explanation": "Nell'homunculus motorio faccia e arto superiore sono rappresentati sulla superficie laterale dell'emisfero, irrorata prevalentemente dalla ACM.",
+      "lesionSite": "Giro precentrale laterale sinistro",
+      "vascularTerritory": "Arteria cerebrale media sinistra",
+      "structuresInvolved": [
+        "corteccia motoria primaria laterale"
+      ]
+    },
+    {
+      "id": "les_lang_008",
+      "type": "multiple",
+      "topicId": "linguaggio_corteccia",
+      "difficulty": "intermedio",
+      "tags": [
+        "aprassia",
+        "corpo calloso",
+        "disconnessione"
+      ],
+      "question": "Aprassia ideomotoria dell'arto sinistro dopo lesione dell'emisfero dominante: quale struttura di connessione può essere coinvolta?",
+      "options": [
+        "Corpo calloso anteriore/medio",
+        "Chiasma ottico",
+        "Nucleo ambiguo",
+        "Peduncolo cerebellare inferiore"
+      ],
+      "correctIndex": 0,
+      "answer": "Corpo calloso, perché i programmi prassici dominanti devono raggiungere la corteccia motoria destra.",
+      "explanation": "Nei destrimani e in molti mancini, le rappresentazioni prassiche sono dominanti a sinistra; per guidare l'arto sinistro devono trasferirsi all'emisfero destro attraverso il corpo calloso.",
+      "lesionSite": "Corpo calloso",
+      "vascularTerritory": "Arteria cerebrale anteriore / pericallosa",
+      "structuresInvolved": [
+        "fibre callosali fronto-parietali"
+      ]
+    },
+    {
+      "id": "les_att_001",
+      "type": "multiple",
+      "topicId": "attenzione_limbico_calloso",
+      "difficulty": "base",
+      "tags": [
+        "neglect",
+        "parietale destro",
+        "attenzione"
+      ],
+      "question": "Il paziente si rade solo metà destra del viso, ignora il cibo nel lato sinistro del piatto e nega che il braccio sinistro gli appartenga: dove localizzi la lesione?",
+      "options": [
+        "Corteccia parietale posteriore destra",
+        "Area di Broca sinistra",
+        "Bulbo mediale sinistro",
+        "Nucleo VPL sinistro"
+      ],
+      "correctIndex": 0,
+      "answer": "Corteccia parietale posteriore destra.",
+      "explanation": "La corteccia parietale posteriore destra dirige attenzione verso lo spazio corporeo ed extracorporeo controlaterale; la lesione causa neglect sinistro.",
+      "lesionSite": "Parietale posteriore destro",
+      "vascularTerritory": "Arteria cerebrale media destra, rami parietali",
+      "structuresInvolved": [
+        "corteccia parietale associativa"
+      ]
+    },
+    {
+      "id": "les_att_002",
+      "type": "multiple",
+      "topicId": "attenzione_limbico_calloso",
+      "difficulty": "intermedio",
+      "tags": [
+        "corpo calloso",
+        "disconnessione",
+        "mano sinistra"
+      ],
+      "question": "Dopo callosotomia completa, un oggetto nella mano sinistra a occhi chiusi non può essere nominato, ma viene usato correttamente: perché?",
+      "options": [
+        "L'informazione somatosensitiva arriva all'emisfero destro ma non raggiunge le aree linguistiche sinistre",
+        "Il nervo mediano sinistro è lesionato",
+        "Il talamo destro non riceve più sensibilità",
+        "La corteccia visiva primaria è distrutta"
+      ],
+      "correctIndex": 0,
+      "answer": "Disconnessione callosale tra emisfero destro somatosensitivo e emisfero sinistro linguistico.",
+      "explanation": "La mano sinistra proietta soprattutto alla corteccia somatosensitiva destra; la denominazione richiede le aree linguistiche dominanti sinistre, non raggiungibili senza corpo calloso.",
+      "lesionSite": "Corpo calloso",
+      "vascularTerritory": "Arteria pericallosa / ACA se vascolare",
+      "structuresInvolved": [
+        "fibre callosali somatosensitive"
+      ]
+    },
+    {
+      "id": "les_att_003",
+      "type": "multiple",
+      "topicId": "attenzione_limbico_calloso",
+      "difficulty": "base",
+      "tags": [
+        "ippocampo",
+        "memoria",
+        "amnesia anterograda"
+      ],
+      "question": "Dopo rimozione bilaterale temporale mesiale il paziente sviluppa grave amnesia anterograda: quale struttura è stata asportata?",
+      "options": [
+        "Ippocampo bilaterale",
+        "Amigdala destra soltanto",
+        "Nucleo rosso",
+        "PPRF"
+      ],
+      "correctIndex": 0,
+      "answer": "Ippocampo bilaterale.",
+      "explanation": "L'ippocampo è essenziale per formazione e consolidamento di nuove memorie dichiarative.",
+      "lesionSite": "Lobi temporali mesiali bilaterali",
+      "vascularTerritory": "Rami ACP / coroidale anteriore",
+      "structuresInvolved": [
+        "ippocampo"
+      ]
+    },
+    {
+      "id": "les_att_004",
+      "type": "multiple",
+      "topicId": "attenzione_limbico_calloso",
+      "difficulty": "intermedio",
+      "tags": [
+        "fornice",
+        "Papez",
+        "memoria"
+      ],
+      "question": "Una lesione del fornice produce deficit di memoria: quale circuito viene interrotto?",
+      "options": [
+        "Circuito di Papez",
+        "Via cortico-spinale",
+        "Via spinotalamica",
+        "Circuito visivo retino-genicolo-calcarino"
+      ],
+      "correctIndex": 0,
+      "answer": "Circuito di Papez.",
+      "explanation": "Il fornice collega ippocampo e corpi mammillari, costituendo una via principale del circuito limbico della memoria.",
+      "lesionSite": "Fornice",
+      "vascularTerritory": "ACA / rami profondi a seconda della sede",
+      "structuresInvolved": [
+        "fornice",
+        "ippocampo",
+        "corpi mammillari"
+      ]
+    },
+    {
+      "id": "les_att_005",
+      "type": "multiple",
+      "topicId": "attenzione_limbico_calloso",
+      "difficulty": "intermedio",
+      "tags": [
+        "amigdala",
+        "temporale mediale",
+        "agnosia visiva"
+      ],
+      "question": "Iperoralità, ipersessualità, docilità e agnosia visiva dopo lesione bilaterale: quali strutture sono più coinvolte?",
+      "options": [
+        "Lobi temporali mediali bilaterali, incluse amigdale",
+        "Ponte ventrale bilaterale",
+        "Bulbo mediale bilaterale",
+        "Corteccia motoria primaria bilaterale"
+      ],
+      "correctIndex": 0,
+      "answer": "Lobi temporali mediali bilaterali, incluse amigdale.",
+      "explanation": "Le amigdale attribuiscono salienza emotiva agli stimoli; la corteccia temporale ventrale partecipa al riconoscimento visivo.",
+      "lesionSite": "Temporale mediale bilaterale",
+      "vascularTerritory": "Rami temporali ACP / coroidale anteriore",
+      "structuresInvolved": [
+        "amigdala",
+        "corteccia temporale ventrale"
+      ]
+    },
+    {
+      "id": "les_att_006",
+      "type": "multiple",
+      "topicId": "attenzione_limbico_calloso",
+      "difficulty": "intermedio",
+      "tags": [
+        "callosotomia",
+        "somatosensitiva",
+        "linguaggio"
+      ],
+      "question": "Un paziente riconosce un oggetto con la mano destra ma non riesce a denominarlo con la mano sinistra dopo sezione callosale: quale principio anatomico spiega il quadro?",
+      "options": [
+        "Linguaggio lateralizzato a sinistra e sensibilità della mano sinistra proiettata a destra",
+        "Linguaggio lateralizzato a destra e vista proiettata bilateralmente",
+        "Entrambe le mani proiettano solo a sinistra",
+        "Il corpo calloso trasporta solo fibre motorie oculari"
+      ],
+      "correctIndex": 0,
+      "answer": "Lateralizzazione linguistica sinistra con disconnessione dell'informazione somatosensitiva destra.",
+      "explanation": "La mano sinistra invia informazioni alla corteccia somatosensitiva destra; per nominare l'oggetto servono le aree linguistiche sinistre.",
+      "lesionSite": "Corpo calloso",
+      "vascularTerritory": null,
+      "structuresInvolved": [
+        "fibre callosali"
+      ]
+    },
+    {
+      "id": "les_att_007",
+      "type": "multiple",
+      "topicId": "attenzione_limbico_calloso",
+      "difficulty": "avanzato",
+      "tags": [
+        "Papez",
+        "corpi mammillari",
+        "talamo anteriore"
+      ],
+      "question": "Confabulazione e amnesia dopo danno dei corpi mammillari e del talamo anteriore: quale sistema funzionale è interrotto?",
+      "options": [
+        "Circuito ippocampo-fornice-corpi mammillari-talamo anteriore-cingolo",
+        "Via piramidale",
+        "Via vestibolo-oculare",
+        "Via uditiva primaria"
+      ],
+      "correctIndex": 0,
+      "answer": "Circuito di Papez della memoria.",
+      "explanation": "Il circuito collega ippocampo, fornice, corpi mammillari, tratto mammillo-talamico, nuclei anteriori del talamo e giro del cingolo.",
+      "lesionSite": "Diencefalo limbico",
+      "vascularTerritory": "Rami perforanti posteriori",
+      "structuresInvolved": [
+        "corpi mammillari",
+        "talamo anteriore",
+        "fornice"
+      ]
+    },
+    {
+      "id": "les_tal_001",
+      "type": "multiple",
+      "topicId": "talamo_capsula_base",
+      "difficulty": "base",
+      "tags": [
+        "talamo",
+        "VPL",
+        "VPM",
+        "dolore centrale"
+      ],
+      "question": "Perdita completa iniziale della sensibilità della metà controlaterale del corpo seguita da dolore urente spontaneo: quali nuclei sono coinvolti?",
+      "options": [
+        "VPL e VPM controlaterali",
+        "Nuclei caudato e accumbens",
+        "Nucleo rosso e substantia nigra",
+        "Collicoli superiori"
+      ],
+      "correctIndex": 0,
+      "answer": "Nuclei talamici VPL e VPM controlaterali.",
+      "explanation": "Il VPL riceve sensibilità somatica dal corpo; il VPM dal volto. Una lesione talamica può dare perdita sensitiva iniziale e successivo dolore centrale.",
+      "lesionSite": "Talamo controlaterale ai sintomi",
+      "vascularTerritory": "Rami talamici della PCA / comunicante posteriore",
+      "structuresInvolved": [
+        "VPL",
+        "VPM"
+      ]
+    },
+    {
+      "id": "les_tal_002",
+      "type": "multiple",
+      "topicId": "talamo_capsula_base",
+      "difficulty": "base",
+      "tags": [
+        "capsula interna",
+        "lacuna",
+        "corticospinale"
+      ],
+      "question": "Emiparesi motoria pura controlaterale, senza afasia né deficit sensitivi corticali: quale sede profonda è classica?",
+      "options": [
+        "Braccio posteriore della capsula interna",
+        "Corteccia occipitale",
+        "Chiasma ottico",
+        "Peduncolo cerebellare inferiore"
+      ],
+      "correctIndex": 0,
+      "answer": "Braccio posteriore della capsula interna.",
+      "explanation": "Le fibre corticospinali sono concentrate nella capsula interna; piccole lesioni profonde possono produrre deficit motorio puro.",
+      "lesionSite": "Capsula interna",
+      "vascularTerritory": "Arterie lenticolostriate / coroidale anteriore",
+      "structuresInvolved": [
+        "braccio posteriore",
+        "fibre corticospinali"
+      ]
+    },
+    {
+      "id": "les_tal_003",
+      "type": "multiple",
+      "topicId": "talamo_capsula_base",
+      "difficulty": "intermedio",
+      "tags": [
+        "capsula interna",
+        "talamocorticale",
+        "radiazioni ottiche"
+      ],
+      "question": "Emiparesi e perdita della sensibilità controlaterale con possibile emianopsia: quale regione compatta può spiegare più deficit insieme?",
+      "options": [
+        "Capsula interna posteriore e regioni adiacenti",
+        "Solo corno anteriore midollare",
+        "Solo area di Broca",
+        "Solo nervo faciale periferico"
+      ],
+      "correctIndex": 0,
+      "answer": "Capsula interna posteriore e strutture profonde adiacenti.",
+      "explanation": "In uno spazio ristretto decorrono fibre motorie, sensitive talamocorticali e radiazioni ottiche posteriori/retrolenticolari.",
+      "lesionSite": "Capsula interna profonda",
+      "vascularTerritory": "Lenticolostriate / coroidale anteriore",
+      "structuresInvolved": [
+        "corticospinale",
+        "talamocorticali",
+        "radiazioni ottiche"
+      ]
+    },
+    {
+      "id": "les_tal_004",
+      "type": "multiple",
+      "topicId": "talamo_capsula_base",
+      "difficulty": "intermedio",
+      "tags": [
+        "nucleo subtalamico",
+        "emiballismo",
+        "nuclei della base"
+      ],
+      "question": "Movimenti balistici ampi e violenti dell'emicorpo destro: quale nucleo è lesionato a sinistra?",
+      "options": [
+        "Nucleo subtalamico",
+        "Nucleo VPM",
+        "Nucleo ambiguo",
+        "Nucleo gracile"
+      ],
+      "correctIndex": 0,
+      "answer": "Nucleo subtalamico sinistro.",
+      "explanation": "Il nucleo subtalamico fa parte della via indiretta dei nuclei della base; la sua lesione riduce l'inibizione dei movimenti indesiderati controlaterali.",
+      "lesionSite": "Nucleo subtalamico sinistro",
+      "vascularTerritory": "Rami perforanti della PCA / comunicante posteriore",
+      "structuresInvolved": [
+        "nucleo subtalamico"
+      ]
+    },
+    {
+      "id": "les_tal_005",
+      "type": "multiple",
+      "topicId": "talamo_capsula_base",
+      "difficulty": "avanzato",
+      "tags": [
+        "disartria",
+        "mano goffa",
+        "lacuna"
+      ],
+      "question": "Deficit motorio controlaterale con disartria marcata e mano impacciata, senza chiari segni corticali: quale sede profonda è sospetta?",
+      "options": [
+        "Capsula interna o ponte paramediano",
+        "Area visiva primaria",
+        "Chiasma ottico",
+        "Giro fusiforme"
+      ],
+      "correctIndex": 0,
+      "answer": "Piccola lesione profonda della capsula interna o del ponte paramediano.",
+      "explanation": "Fibre corticospinali e corticobulbari compatte possono dare disartria e impaccio motorio controlaterale senza afasia, neglect o deficit visivi corticali.",
+      "lesionSite": "Capsula interna / ponte paramediano",
+      "vascularTerritory": "Lenticolostriate o rami pontini basilari",
+      "structuresInvolved": [
+        "corticospinale",
+        "corticobulbare"
+      ]
+    },
+    {
+      "id": "les_tal_006",
+      "type": "multiple",
+      "topicId": "talamo_capsula_base",
+      "difficulty": "intermedio",
+      "tags": [
+        "talamo",
+        "sensitivo puro",
+        "VPL",
+        "VPM"
+      ],
+      "question": "Perdita sensitiva pura di volto, braccio e gamba controlaterali senza deficit motorio: quale sede è più classica?",
+      "options": [
+        "Talamo VPL/VPM",
+        "Peduncolo cerebrale",
+        "Area di Broca",
+        "Nucleo subtalamico"
+      ],
+      "correctIndex": 0,
+      "answer": "Talamo sensitivo, soprattutto VPL e VPM.",
+      "explanation": "Una piccola lesione talamica può interrompere le afferenze somatosensitive del corpo e del volto senza coinvolgere le vie motorie.",
+      "lesionSite": "Talamo controlaterale",
+      "vascularTerritory": "Rami talamici della PCA",
+      "structuresInvolved": [
+        "VPL",
+        "VPM"
+      ]
+    },
+    {
+      "id": "les_tal_007",
+      "type": "multiple",
+      "topicId": "talamo_capsula_base",
+      "difficulty": "avanzato",
+      "tags": [
+        "coroidale anteriore",
+        "capsula interna",
+        "radiazioni ottiche"
+      ],
+      "question": "Emianopsia omonima, emiparesi e ipoestesia controlaterali dopo lesione profonda: quale arteria può essere coinvolta se colpisce capsula interna posteriore e radiazioni ottiche?",
+      "options": [
+        "Arteria coroidale anteriore",
+        "Arteria labirintica",
+        "Arteria spinale posteriore",
+        "Arteria cerebellare superiore"
+      ],
+      "correctIndex": 0,
+      "answer": "Arteria coroidale anteriore.",
+      "explanation": "L'arteria coroidale anteriore può irrorare braccio posteriore della capsula interna, tratto ottico/radiazioni ottiche e strutture profonde temporali.",
+      "lesionSite": "Capsula interna posteriore / tratto ottico",
+      "vascularTerritory": "Arteria coroidale anteriore",
+      "structuresInvolved": [
+        "braccio posteriore capsula interna",
+        "radiazioni ottiche/tratto ottico"
+      ]
+    },
+    {
+      "id": "les_vasc_001",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "base",
+      "tags": [
+        "ACA",
+        "arto inferiore",
+        "homunculus"
+      ],
+      "question": "Monoparesi dell'arto inferiore destro, soprattutto piede e coscia, con faccia e arto superiore quasi normali: quale arteria è coinvolta?",
+      "options": [
+        "Arteria cerebrale anteriore sinistra",
+        "Arteria cerebrale media sinistra",
+        "Arteria cerebrale posteriore destra",
+        "Arteria basilare"
+      ],
+      "correctIndex": 0,
+      "answer": "Arteria cerebrale anteriore sinistra.",
+      "explanation": "La rappresentazione dell'arto inferiore nell'homunculus è sulla superficie mediale del lobo fronto-parietale, territorio ACA.",
+      "lesionSite": "Corteccia motoria mediale sinistra",
+      "vascularTerritory": "Arteria cerebrale anteriore sinistra",
+      "structuresInvolved": [
+        "lobulo paracentrale",
+        "giro frontale mediale"
+      ]
+    },
+    {
+      "id": "les_vasc_002",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "base",
+      "tags": [
+        "ACM",
+        "faccio-brachiale",
+        "homunculus"
+      ],
+      "question": "Emiparesi faccio-brachiale destra senza deficit prevalente della gamba: quale territorio corticale è coinvolto?",
+      "options": [
+        "Arteria cerebrale media sinistra",
+        "Arteria cerebrale anteriore destra",
+        "Arteria cerebrale posteriore sinistra",
+        "Arteria spinale anteriore"
+      ],
+      "correctIndex": 0,
+      "answer": "Arteria cerebrale media sinistra.",
+      "explanation": "La ACM irrora la superficie laterale dell'emisfero, dove sono rappresentati faccia e arto superiore.",
+      "lesionSite": "Corteccia fronto-parietale laterale sinistra",
+      "vascularTerritory": "Arteria cerebrale media sinistra",
+      "structuresInvolved": [
+        "giro precentrale laterale",
+        "giro postcentrale laterale"
+      ]
+    },
+    {
+      "id": "les_vasc_003",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "intermedio",
+      "tags": [
+        "ACP",
+        "alessia senza agrafia",
+        "splenio",
+        "ippocampo"
+      ],
+      "question": "Emianopsia omonima destra, alessia senza agrafia e lieve deficit di memoria: quale vaso e quali strutture?",
+      "options": [
+        "Arteria cerebrale posteriore sinistra: occipitale sinistro, splenio e ippocampo",
+        "Arteria cerebrale media destra: Broca e Wernicke",
+        "Arteria spinale anteriore: corna anteriori",
+        "Arteria labirintica: coclea"
+      ],
+      "correctIndex": 0,
+      "answer": "Arteria cerebrale posteriore sinistra con occipitale sinistro, splenio e possibile ippocampo.",
+      "explanation": "La ACP irrora corteccia visiva occipitale, splenio e regioni temporo-mesiali. Questo spiega emianopsia controlaterale, disconnessione della lettura e deficit mnestico.",
+      "lesionSite": "Occipitale/splenio/temporale mesiale sinistro",
+      "vascularTerritory": "Arteria cerebrale posteriore sinistra",
+      "structuresInvolved": [
+        "corteccia calcarina",
+        "splenio",
+        "ippocampo"
+      ]
+    },
+    {
+      "id": "les_vasc_004",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "intermedio",
+      "tags": [
+        "ACM inferiore",
+        "Wernicke",
+        "ansa di Meyer"
+      ],
+      "question": "Afasia fluente, deficit del campo visivo superiore destro e lieve emiparesi destra: quale divisione dell'ACM sinistra è più probabile?",
+      "options": [
+        "Divisione inferiore",
+        "Divisione superiore",
+        "Arteria pericallosa",
+        "Arteria spinale anteriore"
+      ],
+      "correctIndex": 0,
+      "answer": "Divisione inferiore dell'arteria cerebrale media sinistra.",
+      "explanation": "La divisione inferiore dell'ACM dominante irrora temporale posteriore/Wernicke e può interessare radiazioni ottiche temporali.",
+      "lesionSite": "Temporale laterale/posteriore sinistro",
+      "vascularTerritory": "Divisione inferiore ACM sinistra",
+      "structuresInvolved": [
+        "area di Wernicke",
+        "radiazioni ottiche temporali"
+      ]
+    },
+    {
+      "id": "les_vasc_005",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "intermedio",
+      "tags": [
+        "ACA",
+        "abulia",
+        "incontinenza",
+        "arto inferiore"
+      ],
+      "question": "Abulia, incontinenza urinaria e debolezza prevalente dell'arto inferiore controlaterale: quale territorio?",
+      "options": [
+        "Arteria cerebrale anteriore",
+        "Arteria cerebrale media inferiore",
+        "Arteria cerebellare superiore",
+        "Arteria labirintica"
+      ],
+      "correctIndex": 0,
+      "answer": "Territorio dell'arteria cerebrale anteriore.",
+      "explanation": "La ACA irrora corteccia frontale mediale e lobulo paracentrale, coinvolti in iniziativa/comportamento, controllo sfinterico e rappresentazione dell'arto inferiore.",
+      "lesionSite": "Frontale mediale / lobulo paracentrale",
+      "vascularTerritory": "Arteria cerebrale anteriore",
+      "structuresInvolved": [
+        "corteccia prefrontale mediale",
+        "area motoria mediale"
+      ]
+    },
+    {
+      "id": "les_vasc_006",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "avanzato",
+      "tags": [
+        "campo oculare frontale",
+        "ACM",
+        "sguardo"
+      ],
+      "question": "Deviazione coniugata degli occhi verso sinistra ed emiparesi destra dopo lesione frontale sinistra: quale area corticale è coinvolta?",
+      "options": [
+        "Campo oculare frontale sinistro",
+        "Campo oculare frontale destro",
+        "Nucleo abducente destro",
+        "Area pretectale bilaterale"
+      ],
+      "correctIndex": 0,
+      "answer": "Campo oculare frontale sinistro.",
+      "explanation": "Il campo oculare frontale attiva saccadi verso il lato controlaterale. Una lesione distruttiva sinistra riduce lo sguardo verso destra, con deviazione degli occhi verso la lesione.",
+      "lesionSite": "Giro frontale medio/posteriore sinistro",
+      "vascularTerritory": "Arteria cerebrale media sinistra",
+      "structuresInvolved": [
+        "frontal eye field"
+      ]
+    },
+    {
+      "id": "les_vasc_007",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "intermedio",
+      "tags": [
+        "astereognosia",
+        "parietale",
+        "sensibilità corticale"
+      ],
+      "question": "Perdita di sensibilità corticale complessa della mano destra, astereognosia e grafestesia compromessa, con sensibilità primaria quasi conservata: quale area è coinvolta?",
+      "options": [
+        "Corteccia somatosensitiva associativa parietale sinistra",
+        "Bulbo mediale destro",
+        "Nucleo rosso sinistro",
+        "Chiasma ottico"
+      ],
+      "correctIndex": 0,
+      "answer": "Corteccia parietale associativa sinistra.",
+      "explanation": "La sensibilità primaria può essere relativamente conservata, ma l'integrazione corticale necessaria a riconoscere oggetti al tatto è alterata.",
+      "lesionSite": "Parietale superiore/inferiore sinistro",
+      "vascularTerritory": "Rami parietali ACM",
+      "structuresInvolved": [
+        "corteccia somatosensitiva associativa"
+      ]
+    },
+    {
+      "id": "les_vasc_008",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "base",
+      "tags": [
+        "cecità corticale",
+        "riflesso pupillare",
+        "occipitale"
+      ],
+      "question": "Cecità corticale con riflessi pupillari conservati: quale sede è bilaterale?",
+      "options": [
+        "Cortecce visive primarie occipitali",
+        "Nervi ottici bilaterali",
+        "Nuclei di Edinger-Westphal",
+        "Retine bilaterali"
+      ],
+      "correctIndex": 0,
+      "answer": "Cortecce visive primarie occipitali bilaterali.",
+      "explanation": "Il riflesso pupillare passa da retina, nervo ottico, area pretectale e Edinger-Westphal; può essere conservato se la lesione è corticale occipitale.",
+      "lesionSite": "Occipitale bilaterale",
+      "vascularTerritory": "Arterie cerebrali posteriori bilaterali",
+      "structuresInvolved": [
+        "corteccia calcarina bilaterale"
+      ]
+    },
+    {
+      "id": "les_vasc_009",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "avanzato",
+      "tags": [
+        "estinzione",
+        "neglect",
+        "parietale destro"
+      ],
+      "question": "Il paziente è consapevole di stimoli singoli a destra e sinistra, ma quando sono presentati insieme ignora quello sinistro: quale funzione corticale è alterata?",
+      "options": [
+        "Attenzione spaziale controlaterale da corteccia parietale destra",
+        "Produzione del linguaggio da Broca",
+        "Olfatto primario",
+        "Propriocezione incosciente cerebellare"
+      ],
+      "correctIndex": 0,
+      "answer": "Attenzione spaziale della corteccia parietale posteriore destra.",
+      "explanation": "L'estinzione sensitiva/visiva sinistra su stimolazione bilaterale è una forma di deficit attentivo, tipica di lesioni parietali destre.",
+      "lesionSite": "Parietale posteriore destro",
+      "vascularTerritory": "ACM destra",
+      "structuresInvolved": [
+        "rete attentiva parietale"
+      ]
+    },
+    {
+      "id": "les_vasc_010",
+      "type": "multiple",
+      "topicId": "territori_corticali",
+      "difficulty": "avanzato",
+      "tags": [
+        "aprassia",
+        "premotoria",
+        "parietale dominante"
+      ],
+      "question": "Difficoltà a pianificare sequenze motorie apprese con forza e comprensione conservate: quale area dell'emisfero dominante è più sospetta?",
+      "options": [
+        "Corteccia parietale/premotoria dominante",
+        "Corteccia visiva primaria",
+        "Nucleo ambiguo",
+        "Nucleo VPL"
+      ],
+      "correctIndex": 0,
+      "answer": "Rete prassica parietale-premotoria dell'emisfero dominante.",
+      "explanation": "L'aprassia deriva da lesioni delle reti che codificano gesti appresi, spesso nell'emisfero dominante, non da deficit di forza primario.",
+      "lesionSite": "Parietale/premotoria sinistra dominante",
+      "vascularTerritory": "ACM sinistra",
+      "structuresInvolved": [
+        "corteccia parietale inferiore",
+        "corteccia premotoria"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2231 @@
+{
+  "app": {
+    "title": "NeuroQuiz",
+    "subtitle": "Flashcards e quiz a risposta multipla per l’esame di Neuroanatomia",
+    "exam": "Neuroanatomia",
+    "version": "2.0.0-completo",
+    "generatedAt": "2026-06-05",
+    "accentColor": "#6d5dfc",
+    "passThreshold": 75,
+    "shuffleOnStart": true,
+    "persistProgress": true,
+    "schema": {
+      "itemTypes": [
+        "flashcard",
+        "multiple"
+      ],
+      "difficulty": [
+        "base",
+        "intermedio",
+        "avanzato"
+      ],
+      "multipleCorrectIndex": "Indice zero-based dell’opzione corretta"
+    }
+  },
+  "topics": [
+    {
+      "id": "organizzazione_generale",
+      "name": "Organizzazione generale",
+      "description": "SNC, SNP, sostanza grigia, sostanza bianca e terminologia."
+    },
+    {
+      "id": "sviluppo",
+      "name": "Sviluppo del sistema nervoso",
+      "description": "Tubo neurale, vescicole encefaliche, creste neurali e derivati."
+    },
+    {
+      "id": "midollo",
+      "name": "Midollo spinale",
+      "description": "Segmenti, radici, corna spinali, riflessi e organizzazione segmentaria."
+    },
+    {
+      "id": "vie_ascendenti",
+      "name": "Vie ascendenti",
+      "description": "Cordoni posteriori, spinotalamico, spinocerebellari e sensibilità."
+    },
+    {
+      "id": "vie_discendenti",
+      "name": "Vie discendenti",
+      "description": "Sistema piramidale, extrapiramidale e controllo motorio."
+    },
+    {
+      "id": "tronco",
+      "name": "Tronco encefalico",
+      "description": "Bulbo, ponte, mesencefalo, formazione reticolare e nuclei."
+    },
+    {
+      "id": "nervi_cranici",
+      "name": "Nervi cranici",
+      "description": "Origine, nuclei, componenti funzionali e deficit."
+    },
+    {
+      "id": "cervelletto",
+      "name": "Cervelletto",
+      "description": "Divisioni funzionali, nuclei profondi, peduncoli e circuiti."
+    },
+    {
+      "id": "diencefalo",
+      "name": "Diencefalo",
+      "description": "Talamo, ipotalamo, epitalamo, subtalamo e metatalamo."
+    },
+    {
+      "id": "telencefalo",
+      "name": "Telencefalo e corteccia",
+      "description": "Lobi, aree corticali, capsule, commissure e sostanza bianca."
+    },
+    {
+      "id": "nuclei_base",
+      "name": "Nuclei della base",
+      "description": "Striato, pallido, substantia nigra, subtalamo e circuiti."
+    },
+    {
+      "id": "limbico",
+      "name": "Sistema limbico",
+      "description": "Ippocampo, amigdala, circuito di Papez, memoria, emozioni e olfatto."
+    },
+    {
+      "id": "meningi_liquor",
+      "name": "Meningi, ventricoli e liquor",
+      "description": "Meningi, ventricoli, circolazione liquorale e barriere."
+    },
+    {
+      "id": "vascolarizzazione",
+      "name": "Vascolarizzazione encefalica",
+      "description": "Poligono di Willis, territori arteriosi, seni venosi e sindromi."
+    },
+    {
+      "id": "sna",
+      "name": "Sistema nervoso autonomo",
+      "description": "Simpatico, parasimpatico, enterico e vie viscerali."
+    },
+    {
+      "id": "clinica",
+      "name": "Correlazioni cliniche",
+      "description": "Localizzazione di lesione e quadri neuroanatomici classici."
+    }
+  ],
+  "items": [
+    {
+      "id": "org_fc_001",
+      "type": "flashcard",
+      "topicId": "organizzazione_generale",
+      "difficulty": "base",
+      "tags": [
+        "SNC",
+        "SNP"
+      ],
+      "question": "Quali strutture costituiscono il sistema nervoso centrale?",
+      "answer": "Encefalo e midollo spinale.",
+      "explanation": "Il sistema nervoso periferico comprende nervi cranici, nervi spinali, gangli e recettori periferici."
+    },
+    {
+      "id": "org_mcq_001",
+      "type": "multiple",
+      "topicId": "organizzazione_generale",
+      "difficulty": "base",
+      "tags": [
+        "sostanza bianca"
+      ],
+      "question": "Nel SNC la sostanza bianca è costituita prevalentemente da:",
+      "options": [
+        "Corpi cellulari neuronali",
+        "Assoni mielinizzati",
+        "Plessi corioidei",
+        "Cellule ependimali"
+      ],
+      "correctIndex": 1,
+      "answer": "Assoni mielinizzati",
+      "explanation": "La sostanza bianca contiene fasci di fibre nervose, spesso mielinizzate."
+    },
+    {
+      "id": "org_fc_002",
+      "type": "flashcard",
+      "topicId": "organizzazione_generale",
+      "difficulty": "base",
+      "tags": [
+        "nucleo",
+        "ganglio"
+      ],
+      "question": "Qual è la differenza tra nucleo e ganglio?",
+      "answer": "Un nucleo è un aggregato di corpi neuronali nel SNC; un ganglio è un aggregato di corpi neuronali nel SNP.",
+      "explanation": "La distinzione è anatomica e topografica."
+    },
+    {
+      "id": "org_mcq_002",
+      "type": "multiple",
+      "topicId": "organizzazione_generale",
+      "difficulty": "intermedio",
+      "tags": [
+        "afferente",
+        "efferente"
+      ],
+      "question": "Una fibra afferente conduce informazioni:",
+      "options": [
+        "Dal SNC ai muscoli",
+        "Dai recettori periferici al SNC",
+        "Tra due aree corticali dello stesso emisfero",
+        "Dal cervelletto alla periferia"
+      ],
+      "correctIndex": 1,
+      "answer": "Dai recettori periferici al SNC",
+      "explanation": "Afferente significa diretta verso il centro; efferente dal centro verso la periferia."
+    },
+    {
+      "id": "org_fc_003",
+      "type": "flashcard",
+      "topicId": "organizzazione_generale",
+      "difficulty": "intermedio",
+      "tags": [
+        "glia"
+      ],
+      "question": "Quali sono le principali cellule gliali del SNC?",
+      "answer": "Astrociti, oligodendrociti, microglia e cellule ependimali.",
+      "explanation": "Nel SNP le principali cellule gliali sono cellule di Schwann e cellule satelliti."
+    },
+    {
+      "id": "org_mcq_003",
+      "type": "multiple",
+      "topicId": "organizzazione_generale",
+      "difficulty": "base",
+      "tags": [
+        "mielina"
+      ],
+      "question": "Quale cellula produce mielina nel sistema nervoso centrale?",
+      "options": [
+        "Cellula di Schwann",
+        "Oligodendrocita",
+        "Astrocita",
+        "Microglia"
+      ],
+      "correctIndex": 1,
+      "answer": "Oligodendrocita",
+      "explanation": "La cellula di Schwann mielinizza nel sistema nervoso periferico."
+    },
+    {
+      "id": "org_fc_004",
+      "type": "flashcard",
+      "topicId": "organizzazione_generale",
+      "difficulty": "intermedio",
+      "tags": [
+        "neurone"
+      ],
+      "question": "Che cosa distingue un neurone pseudounipolare?",
+      "answer": "Possiede un unico prolungamento che si biforca in ramo periferico e ramo centrale.",
+      "explanation": "È tipico di molti neuroni sensitivi dei gangli spinali."
+    },
+    {
+      "id": "org_mcq_004",
+      "type": "multiple",
+      "topicId": "organizzazione_generale",
+      "difficulty": "intermedio",
+      "tags": [
+        "astrociti",
+        "barriera ematoencefalica"
+      ],
+      "question": "Gli astrociti contribuiscono soprattutto a:",
+      "options": [
+        "Contrazione muscolare",
+        "Supporto metabolico e barriera ematoencefalica",
+        "Produzione di anticorpi",
+        "Mielina periferica"
+      ],
+      "correctIndex": 1,
+      "answer": "Supporto metabolico e barriera ematoencefalica",
+      "explanation": "Gli astrociti regolano l'ambiente extracellulare e partecipano alla barriera ematoencefalica."
+    },
+    {
+      "id": "svil_fc_001",
+      "type": "flashcard",
+      "topicId": "sviluppo",
+      "difficulty": "base",
+      "tags": [
+        "tubo neurale"
+      ],
+      "question": "Da quale struttura embrionale deriva il sistema nervoso centrale?",
+      "answer": "Dal tubo neurale.",
+      "explanation": "Le creste neurali contribuiscono a gran parte del sistema nervoso periferico."
+    },
+    {
+      "id": "svil_mcq_001",
+      "type": "multiple",
+      "topicId": "sviluppo",
+      "difficulty": "base",
+      "tags": [
+        "vescicole"
+      ],
+      "question": "Da quale vescicola primaria deriva il telencefalo?",
+      "options": [
+        "Prosencefalo",
+        "Mesencefalo",
+        "Rombencefalo",
+        "Mielencefalo"
+      ],
+      "correctIndex": 0,
+      "answer": "Prosencefalo",
+      "explanation": "Il prosencefalo dà origine a telencefalo e diencefalo."
+    },
+    {
+      "id": "svil_fc_002",
+      "type": "flashcard",
+      "topicId": "sviluppo",
+      "difficulty": "intermedio",
+      "tags": [
+        "creste neurali"
+      ],
+      "question": "Quali strutture nervose derivano dalle creste neurali?",
+      "answer": "Gangli sensitivi, gangli autonomici, cellule di Schwann e cellule satelliti.",
+      "explanation": "Le creste neurali hanno anche derivati non nervosi."
+    },
+    {
+      "id": "svil_mcq_002",
+      "type": "multiple",
+      "topicId": "sviluppo",
+      "difficulty": "intermedio",
+      "tags": [
+        "placca basale"
+      ],
+      "question": "Nel tubo neurale, la placca basale è associata prevalentemente a:",
+      "options": [
+        "Funzioni sensitive",
+        "Funzioni motorie",
+        "Produzione di liquor",
+        "Formazione delle meningi"
+      ],
+      "correctIndex": 1,
+      "answer": "Funzioni motorie",
+      "explanation": "La placca alare è prevalentemente sensitiva."
+    },
+    {
+      "id": "svil_fc_003",
+      "type": "flashcard",
+      "topicId": "sviluppo",
+      "difficulty": "avanzato",
+      "tags": [
+        "neuropori"
+      ],
+      "question": "Che cosa può comportare la mancata chiusura del neuroporo anteriore?",
+      "answer": "Gravi difetti cranioencefalici, tra cui anencefalia.",
+      "explanation": "La mancata chiusura del neuroporo posteriore è associata a difetti come spina bifida."
+    },
+    {
+      "id": "svil_mcq_003",
+      "type": "multiple",
+      "topicId": "sviluppo",
+      "difficulty": "intermedio",
+      "tags": [
+        "romboencefalo"
+      ],
+      "question": "Il metencefalo dà origine principalmente a:",
+      "options": [
+        "Telencefalo e diencefalo",
+        "Ponte e cervelletto",
+        "Bulbo soltanto",
+        "Midollo spinale"
+      ],
+      "correctIndex": 1,
+      "answer": "Ponte e cervelletto",
+      "explanation": "Il mielencefalo dà origine al bulbo."
+    },
+    {
+      "id": "svil_fc_004",
+      "type": "flashcard",
+      "topicId": "sviluppo",
+      "difficulty": "base",
+      "tags": [
+        "vescicole"
+      ],
+      "question": "Quali sono le tre vescicole encefaliche primarie?",
+      "answer": "Prosencefalo, mesencefalo e rombencefalo.",
+      "explanation": "Da esse derivano le cinque vescicole secondarie."
+    },
+    {
+      "id": "svil_mcq_004",
+      "type": "multiple",
+      "topicId": "sviluppo",
+      "difficulty": "avanzato",
+      "tags": [
+        "cresta neurale"
+      ],
+      "question": "I melanociti derivano principalmente da:",
+      "options": [
+        "Cresta neurale",
+        "Mesoderma parassiale",
+        "Endoderma",
+        "Notocorda"
+      ],
+      "correctIndex": 0,
+      "answer": "Cresta neurale",
+      "explanation": "È un classico derivato non nervoso della cresta neurale."
+    },
+    {
+      "id": "mid_fc_001",
+      "type": "flashcard",
+      "topicId": "midollo",
+      "difficulty": "base",
+      "tags": [
+        "segmenti"
+      ],
+      "question": "Quanti segmenti spinali si riconoscono classicamente?",
+      "answer": "31: 8 cervicali, 12 toracici, 5 lombari, 5 sacrali e 1 coccigeo.",
+      "explanation": "Corrispondono a 31 paia di nervi spinali."
+    },
+    {
+      "id": "mid_mcq_001",
+      "type": "multiple",
+      "topicId": "midollo",
+      "difficulty": "base",
+      "tags": [
+        "corna anteriori"
+      ],
+      "question": "Le corna anteriori del midollo contengono principalmente:",
+      "options": [
+        "Motoneuroni somatici",
+        "Neuroni sensitivi primari",
+        "Plessi corioidei",
+        "Cellule ependimali"
+      ],
+      "correctIndex": 0,
+      "answer": "Motoneuroni somatici",
+      "explanation": "Le corna posteriori sono prevalentemente sensitive."
+    },
+    {
+      "id": "mid_fc_002",
+      "type": "flashcard",
+      "topicId": "midollo",
+      "difficulty": "base",
+      "tags": [
+        "radici"
+      ],
+      "question": "Differenza funzionale tra radice dorsale e ventrale?",
+      "answer": "La dorsale trasporta afferenze sensitive; la ventrale efferenze motorie.",
+      "explanation": "Il ganglio della radice dorsale contiene neuroni sensitivi pseudounipolari."
+    },
+    {
+      "id": "mid_mcq_002",
+      "type": "multiple",
+      "topicId": "midollo",
+      "difficulty": "intermedio",
+      "tags": [
+        "ganglio spinale"
+      ],
+      "question": "Dove si trovano i corpi cellulari dei neuroni sensitivi primari spinali?",
+      "options": [
+        "Corno anteriore",
+        "Ganglio della radice dorsale",
+        "Colonna intermedio-laterale",
+        "Nucleo gracile"
+      ],
+      "correctIndex": 1,
+      "answer": "Ganglio della radice dorsale",
+      "explanation": "Questi neuroni sono in genere pseudounipolari."
+    },
+    {
+      "id": "mid_fc_003",
+      "type": "flashcard",
+      "topicId": "midollo",
+      "difficulty": "intermedio",
+      "tags": [
+        "rigonfiamenti"
+      ],
+      "question": "A cosa corrispondono i rigonfiamenti cervicale e lombosacrale?",
+      "answer": "A regioni con molti neuroni per l'innervazione degli arti.",
+      "explanation": "Sono correlati ai plessi brachiale e lombosacrale."
+    },
+    {
+      "id": "mid_mcq_003",
+      "type": "multiple",
+      "topicId": "midollo",
+      "difficulty": "base",
+      "tags": [
+        "cauda equina"
+      ],
+      "question": "La cauda equina è formata da:",
+      "options": [
+        "Radici spinali lombari, sacrali e coccigee discendenti",
+        "Fibre commissurali callose",
+        "Peduncoli cerebellari",
+        "Fibre vagali"
+      ],
+      "correctIndex": 0,
+      "answer": "Radici spinali lombari, sacrali e coccigee discendenti",
+      "explanation": "Le radici inferiori decorrono verso il basso prima di uscire."
+    },
+    {
+      "id": "mid_fc_004",
+      "type": "flashcard",
+      "topicId": "midollo",
+      "difficulty": "intermedio",
+      "tags": [
+        "riflessi"
+      ],
+      "question": "Elementi essenziali di un arco riflesso spinale?",
+      "answer": "Recettore, fibra afferente, centro integrativo, fibra efferente ed effettore.",
+      "explanation": "Nel riflesso miotatico monosinaptico l'afferenza Ia contatta direttamente il motoneurone alfa."
+    },
+    {
+      "id": "mid_mcq_004",
+      "type": "multiple",
+      "topicId": "midollo",
+      "difficulty": "intermedio",
+      "tags": [
+        "lamine di Rexed"
+      ],
+      "question": "Le lamine di Rexed I-VI sono localizzate prevalentemente:",
+      "options": [
+        "Nel corno posteriore",
+        "Nel corno anteriore",
+        "Nei cordoni posteriori",
+        "Nel funicolo laterale"
+      ],
+      "correctIndex": 0,
+      "answer": "Nel corno posteriore",
+      "explanation": "Sono implicate nell'elaborazione sensitiva."
+    },
+    {
+      "id": "mid_fc_005",
+      "type": "flashcard",
+      "topicId": "midollo",
+      "difficulty": "avanzato",
+      "tags": [
+        "colonna intermedio-laterale"
+      ],
+      "question": "Dove si trovano i neuroni pregangliari simpatici spinali?",
+      "answer": "Nella colonna intermedio-laterale, soprattutto nei segmenti T1-L2.",
+      "explanation": "Da qui originano fibre simpatiche pregangliari."
+    },
+    {
+      "id": "mid_mcq_005",
+      "type": "multiple",
+      "topicId": "midollo",
+      "difficulty": "base",
+      "tags": [
+        "filum terminale"
+      ],
+      "question": "Il filum terminale è principalmente:",
+      "options": [
+        "Un prolungamento piale che stabilizza il midollo",
+        "Un nervo cranico",
+        "Un fascio corticospinale",
+        "Un seno venoso durale"
+      ],
+      "correctIndex": 0,
+      "answer": "Un prolungamento piale che stabilizza il midollo",
+      "explanation": "Si estende dal cono midollare verso il coccige."
+    },
+    {
+      "id": "asc_fc_001",
+      "type": "flashcard",
+      "topicId": "vie_ascendenti",
+      "difficulty": "base",
+      "tags": [
+        "cordoni posteriori"
+      ],
+      "question": "Quali modalità sensitive trasporta il sistema cordoni posteriori-lemnisco mediale?",
+      "answer": "Tatto discriminativo, vibrazione e propriocezione cosciente.",
+      "explanation": "Le fibre ascendono ipsilateralmente e decussano nel bulbo."
+    },
+    {
+      "id": "asc_mcq_001",
+      "type": "multiple",
+      "topicId": "vie_ascendenti",
+      "difficulty": "base",
+      "tags": [
+        "spinotalamico"
+      ],
+      "question": "Dove decussano generalmente le fibre spinotalamiche?",
+      "options": [
+        "Nel midollo tramite commissura bianca anteriore",
+        "Nel ponte",
+        "Nel talamo",
+        "Nel corpo calloso"
+      ],
+      "correctIndex": 0,
+      "answer": "Nel midollo tramite commissura bianca anteriore",
+      "explanation": "La decussazione avviene entro pochi metameri dall'ingresso."
+    },
+    {
+      "id": "asc_fc_002",
+      "type": "flashcard",
+      "topicId": "vie_ascendenti",
+      "difficulty": "intermedio",
+      "tags": [
+        "gracile",
+        "cuneato"
+      ],
+      "question": "Differenza tra fascicolo gracile e cuneato?",
+      "answer": "Il gracile trasporta informazioni da arto inferiore e tronco inferiore; il cuneato da arto superiore e tronco superiore.",
+      "explanation": "Il cuneato è presente sopra i livelli toracici superiori."
+    },
+    {
+      "id": "asc_mcq_002",
+      "type": "multiple",
+      "topicId": "vie_ascendenti",
+      "difficulty": "intermedio",
+      "tags": [
+        "VPL"
+      ],
+      "question": "Le informazioni somatosensitive del corpo raggiungono soprattutto quale nucleo talamico?",
+      "options": [
+        "Corpo genicolato laterale",
+        "VPL",
+        "Nucleo dorsomediale",
+        "Corpo genicolato mediale"
+      ],
+      "correctIndex": 1,
+      "answer": "VPL",
+      "explanation": "Il VPM è più legato alla sensibilità del volto."
+    },
+    {
+      "id": "asc_fc_003",
+      "type": "flashcard",
+      "topicId": "vie_ascendenti",
+      "difficulty": "avanzato",
+      "tags": [
+        "spinocerebellare"
+      ],
+      "question": "Che informazione trasportano le vie spinocerebellari?",
+      "answer": "Propriocezione incosciente utile al controllo cerebellare del movimento.",
+      "explanation": "Informano il cervelletto sullo stato biomeccanico del corpo."
+    },
+    {
+      "id": "asc_mcq_003",
+      "type": "multiple",
+      "topicId": "vie_ascendenti",
+      "difficulty": "avanzato",
+      "tags": [
+        "Clarke"
+      ],
+      "question": "Il nucleo dorsale di Clarke è associato soprattutto a:",
+      "options": [
+        "Tratto spinocerebellare dorsale",
+        "Tratto corticospinale laterale",
+        "Lemnisco trigeminale",
+        "Radiazione ottica"
+      ],
+      "correctIndex": 0,
+      "answer": "Tratto spinocerebellare dorsale",
+      "explanation": "Contribuisce alla via spinocerebellare dorsale."
+    },
+    {
+      "id": "asc_fc_004",
+      "type": "flashcard",
+      "topicId": "vie_ascendenti",
+      "difficulty": "intermedio",
+      "tags": [
+        "dolore",
+        "temperatura"
+      ],
+      "question": "Quale via trasporta dolore e temperatura dal corpo?",
+      "answer": "Il sistema anterolaterale, soprattutto il tratto spinotalamico laterale.",
+      "explanation": "Il tatto grossolano può viaggiare in componenti anterolaterali."
+    },
+    {
+      "id": "asc_mcq_004",
+      "type": "multiple",
+      "topicId": "vie_ascendenti",
+      "difficulty": "base",
+      "tags": [
+        "lemnisco mediale"
+      ],
+      "question": "Il lemnisco mediale origina dopo la decussazione di fibre provenienti da:",
+      "options": [
+        "Nuclei gracile e cuneato",
+        "Corpi genicolati",
+        "Nucleo rosso",
+        "Corteccia premotoria"
+      ],
+      "correctIndex": 0,
+      "answer": "Nuclei gracile e cuneato",
+      "explanation": "Questi nuclei si trovano nel bulbo caudale."
+    },
+    {
+      "id": "asc_fc_005",
+      "type": "flashcard",
+      "topicId": "vie_ascendenti",
+      "difficulty": "avanzato",
+      "tags": [
+        "somatotopia"
+      ],
+      "question": "Com'è organizzata la somatotopia nei cordoni posteriori?",
+      "answer": "Le fibre sacrali sono più mediali, le cervicali più laterali.",
+      "explanation": "Questa disposizione è utile nella localizzazione delle lesioni midollari."
+    },
+    {
+      "id": "disc_fc_001",
+      "type": "flashcard",
+      "topicId": "vie_discendenti",
+      "difficulty": "base",
+      "tags": [
+        "corticospinale"
+      ],
+      "question": "Funzione principale del tratto corticospinale?",
+      "answer": "Controllo volontario del movimento, soprattutto movimenti fini distali.",
+      "explanation": "È parte del sistema piramidale."
+    },
+    {
+      "id": "disc_mcq_001",
+      "type": "multiple",
+      "topicId": "vie_discendenti",
+      "difficulty": "base",
+      "tags": [
+        "decussazione piramidale"
+      ],
+      "question": "La maggior parte delle fibre corticospinali decussa:",
+      "options": [
+        "Nel mesencefalo",
+        "Nel ponte",
+        "Nel bulbo caudale",
+        "Nel talamo"
+      ],
+      "correctIndex": 2,
+      "answer": "Nel bulbo caudale",
+      "explanation": "La decussazione forma il tratto corticospinale laterale."
+    },
+    {
+      "id": "disc_fc_002",
+      "type": "flashcard",
+      "topicId": "vie_discendenti",
+      "difficulty": "intermedio",
+      "tags": [
+        "corticobulbare"
+      ],
+      "question": "Che cos'è il tratto corticobulbare?",
+      "answer": "Una via corticale discendente verso nuclei motori dei nervi cranici.",
+      "explanation": "Controlla muscolatura di volto, lingua, faringe e laringe."
+    },
+    {
+      "id": "disc_mcq_002",
+      "type": "multiple",
+      "topicId": "vie_discendenti",
+      "difficulty": "intermedio",
+      "tags": [
+        "capsula interna"
+      ],
+      "question": "Le fibre corticospinali attraversano soprattutto quale porzione della capsula interna?",
+      "options": [
+        "Braccio anteriore",
+        "Ginocchio",
+        "Braccio posteriore",
+        "Capsula estrema"
+      ],
+      "correctIndex": 2,
+      "answer": "Braccio posteriore",
+      "explanation": "Le corticobulbari sono più associate al ginocchio."
+    },
+    {
+      "id": "disc_fc_003",
+      "type": "flashcard",
+      "topicId": "vie_discendenti",
+      "difficulty": "avanzato",
+      "tags": [
+        "reticolospinale"
+      ],
+      "question": "Funzione importante delle vie reticolospinali?",
+      "answer": "Regolazione del tono, postura e componenti automatiche del movimento.",
+      "explanation": "Originano dalla formazione reticolare pontina e bulbare."
+    },
+    {
+      "id": "disc_mcq_003",
+      "type": "multiple",
+      "topicId": "vie_discendenti",
+      "difficulty": "avanzato",
+      "tags": [
+        "rubrospinale"
+      ],
+      "question": "Il tratto rubrospinale origina principalmente da:",
+      "options": [
+        "Nucleo rosso",
+        "Nucleo subtalamico",
+        "Nucleo dentato",
+        "Collicolo superiore"
+      ],
+      "correctIndex": 0,
+      "answer": "Nucleo rosso",
+      "explanation": "È una via extrapiramidale descritta anatomicamente anche nell'uomo."
+    },
+    {
+      "id": "disc_fc_004",
+      "type": "flashcard",
+      "topicId": "vie_discendenti",
+      "difficulty": "intermedio",
+      "tags": [
+        "vestibolospinale"
+      ],
+      "question": "Quale funzione hanno le vie vestibolospinali?",
+      "answer": "Contribuiscono a equilibrio, postura e controllo dei muscoli antigravitari.",
+      "explanation": "Originano dai nuclei vestibolari."
+    },
+    {
+      "id": "disc_mcq_004",
+      "type": "multiple",
+      "topicId": "vie_discendenti",
+      "difficulty": "intermedio",
+      "tags": [
+        "tettospinale"
+      ],
+      "question": "Il tratto tettospinale è correlato soprattutto a:",
+      "options": [
+        "Riflessi di orientamento di testa e collo",
+        "Movimento fine delle dita",
+        "Sensibilità vibratoria",
+        "Produzione del liquor"
+      ],
+      "correctIndex": 0,
+      "answer": "Riflessi di orientamento di testa e collo",
+      "explanation": "Origina dal collicolo superiore."
+    },
+    {
+      "id": "tron_fc_001",
+      "type": "flashcard",
+      "topicId": "tronco",
+      "difficulty": "base",
+      "tags": [
+        "parti"
+      ],
+      "question": "Quali sono le tre parti del tronco encefalico?",
+      "answer": "Mesencefalo, ponte e bulbo.",
+      "explanation": "Connette encefalo, cervelletto e midollo spinale."
+    },
+    {
+      "id": "tron_mcq_001",
+      "type": "multiple",
+      "topicId": "tronco",
+      "difficulty": "base",
+      "tags": [
+        "piramidi"
+      ],
+      "question": "Le piramidi bulbari contengono principalmente:",
+      "options": [
+        "Fibre corticospinali",
+        "Fibre ottiche",
+        "Fibre spinocerebellari dorsali",
+        "Fibre callose"
+      ],
+      "correctIndex": 0,
+      "answer": "Fibre corticospinali",
+      "explanation": "Nel bulbo caudale molte fibre decussano."
+    },
+    {
+      "id": "tron_fc_002",
+      "type": "flashcard",
+      "topicId": "tronco",
+      "difficulty": "intermedio",
+      "tags": [
+        "oliva inferiore"
+      ],
+      "question": "Che cos'è l'oliva inferiore?",
+      "answer": "Un nucleo bulbare dei circuiti olivo-cerebellari.",
+      "explanation": "Proietta al cervelletto tramite fibre rampicanti."
+    },
+    {
+      "id": "tron_mcq_002",
+      "type": "multiple",
+      "topicId": "tronco",
+      "difficulty": "base",
+      "tags": [
+        "trigemino"
+      ],
+      "question": "Quale nervo emerge dalla faccia anterolaterale del ponte?",
+      "options": [
+        "III",
+        "V",
+        "X",
+        "XII"
+      ],
+      "correctIndex": 1,
+      "answer": "V",
+      "explanation": "Il trigemino emerge con una radice sensitiva maggiore e una motoria minore."
+    },
+    {
+      "id": "tron_fc_003",
+      "type": "flashcard",
+      "topicId": "tronco",
+      "difficulty": "intermedio",
+      "tags": [
+        "collicoli"
+      ],
+      "question": "Funzione dei collicoli superiori e inferiori?",
+      "answer": "SuperiorI: riflessi visivi e orientamento dello sguardo; inferiori: vie uditive.",
+      "explanation": "Appartengono al tetto del mesencefalo."
+    },
+    {
+      "id": "tron_mcq_003",
+      "type": "multiple",
+      "topicId": "tronco",
+      "difficulty": "intermedio",
+      "tags": [
+        "substantia nigra"
+      ],
+      "question": "La substantia nigra è localizzata principalmente nel:",
+      "options": [
+        "Bulbo",
+        "Ponte",
+        "Mesencefalo",
+        "Diencefalo dorsale"
+      ],
+      "correctIndex": 2,
+      "answer": "Mesencefalo",
+      "explanation": "È connessa ai nuclei della base."
+    },
+    {
+      "id": "tron_fc_004",
+      "type": "flashcard",
+      "topicId": "tronco",
+      "difficulty": "avanzato",
+      "tags": [
+        "formazione reticolare"
+      ],
+      "question": "Funzioni generali della formazione reticolare?",
+      "answer": "Vigilanza, tono posturale, funzioni autonomiche, modulazione del dolore e schemi motori automatici.",
+      "explanation": "È una rete diffusa del tronco encefalico."
+    },
+    {
+      "id": "tron_mcq_004",
+      "type": "multiple",
+      "topicId": "tronco",
+      "difficulty": "intermedio",
+      "tags": [
+        "peduncoli cerebrali"
+      ],
+      "question": "I peduncoli cerebrali sono caratteristici del:",
+      "options": [
+        "Mesencefalo",
+        "Ponte dorsale",
+        "Bulbo caudale",
+        "Talamo"
+      ],
+      "correctIndex": 0,
+      "answer": "Mesencefalo",
+      "explanation": "Contengono importanti fibre discendenti."
+    },
+    {
+      "id": "tron_fc_005",
+      "type": "flashcard",
+      "topicId": "tronco",
+      "difficulty": "base",
+      "tags": [
+        "quarto ventricolo"
+      ],
+      "question": "Tra quali strutture si trova il quarto ventricolo?",
+      "answer": "Tra tronco encefalico anteriormente e cervelletto posteriormente.",
+      "explanation": "Comunica con lo spazio subaracnoideo tramite forami di Magendie e Luschka."
+    },
+    {
+      "id": "tron_mcq_005",
+      "type": "multiple",
+      "topicId": "tronco",
+      "difficulty": "avanzato",
+      "tags": [
+        "lemnisco laterale"
+      ],
+      "question": "Il lemnisco laterale è associato alla via:",
+      "options": [
+        "Uditiva",
+        "Visiva",
+        "Olfattiva",
+        "Gustativa"
+      ],
+      "correctIndex": 0,
+      "answer": "Uditiva",
+      "explanation": "Trasporta informazioni uditive verso il collicolo inferiore."
+    },
+    {
+      "id": "nc_fc_001",
+      "type": "flashcard",
+      "topicId": "nervi_cranici",
+      "difficulty": "base",
+      "tags": [
+        "mesencefalo"
+      ],
+      "question": "Quali nervi cranici emergono dal mesencefalo?",
+      "answer": "III oculomotore e IV trocleare.",
+      "explanation": "Il IV emerge dorsalmente dal tronco."
+    },
+    {
+      "id": "nc_mcq_001",
+      "type": "multiple",
+      "topicId": "nervi_cranici",
+      "difficulty": "base",
+      "tags": [
+        "trigemino"
+      ],
+      "question": "Il trigemino è associato soprattutto a:",
+      "options": [
+        "Vista",
+        "Sensibilità del volto e masticazione",
+        "Udito",
+        "Movimenti della lingua"
+      ],
+      "correctIndex": 1,
+      "answer": "Sensibilità del volto e masticazione",
+      "explanation": "Ha tre branche: V1, V2, V3."
+    },
+    {
+      "id": "nc_fc_002",
+      "type": "flashcard",
+      "topicId": "nervi_cranici",
+      "difficulty": "intermedio",
+      "tags": [
+        "faciale"
+      ],
+      "question": "Componenti principali del nervo faciale?",
+      "answer": "Motoria branchiale per muscoli mimici, parasimpatica, gustativa dai due terzi anteriori della lingua e piccola quota sensitiva.",
+      "explanation": "Il VII è un nervo misto complesso."
+    },
+    {
+      "id": "nc_mcq_002",
+      "type": "multiple",
+      "topicId": "nervi_cranici",
+      "difficulty": "intermedio",
+      "tags": [
+        "ipoglosso"
+      ],
+      "question": "Lesione periferica del nervo ipoglosso destro: la lingua devia verso:",
+      "options": [
+        "Sinistra",
+        "Destra",
+        "Alto",
+        "Nessuna deviazione"
+      ],
+      "correctIndex": 1,
+      "answer": "Destra",
+      "explanation": "La lingua devia verso il lato della lesione periferica."
+    },
+    {
+      "id": "nc_fc_003",
+      "type": "flashcard",
+      "topicId": "nervi_cranici",
+      "difficulty": "base",
+      "tags": [
+        "I",
+        "II"
+      ],
+      "question": "Quali nervi cranici non emergono dal tronco encefalico?",
+      "answer": "I olfattivo e II ottico.",
+      "explanation": "Sono estensioni rispettivamente di telencefalo e diencefalo."
+    },
+    {
+      "id": "nc_mcq_003",
+      "type": "multiple",
+      "topicId": "nervi_cranici",
+      "difficulty": "base",
+      "tags": [
+        "vago"
+      ],
+      "question": "Il nervo vago corrisponde a quale numero romano?",
+      "options": [
+        "V",
+        "VII",
+        "X",
+        "XII"
+      ],
+      "correctIndex": 2,
+      "answer": "X",
+      "explanation": "Il vago ha componenti motorie, sensitive e parasimpatiche."
+    },
+    {
+      "id": "nc_fc_004",
+      "type": "flashcard",
+      "topicId": "nervi_cranici",
+      "difficulty": "avanzato",
+      "tags": [
+        "nucleo ambiguo"
+      ],
+      "question": "Quali nervi sono associati al nucleo ambiguo?",
+      "answer": "Principalmente IX, X e componente craniale dell'XI.",
+      "explanation": "Innerva muscoli di faringe, laringe e palato."
+    },
+    {
+      "id": "nc_mcq_004",
+      "type": "multiple",
+      "topicId": "nervi_cranici",
+      "difficulty": "intermedio",
+      "tags": [
+        "oculomotori"
+      ],
+      "question": "Quali nervi controllano i muscoli estrinseci dell'occhio?",
+      "options": [
+        "II, III, V",
+        "III, IV, VI",
+        "V, VII, VIII",
+        "IX, X, XI"
+      ],
+      "correctIndex": 1,
+      "answer": "III, IV, VI",
+      "explanation": "Oculomotore, trocleare e abducente."
+    },
+    {
+      "id": "nc_fc_005",
+      "type": "flashcard",
+      "topicId": "nervi_cranici",
+      "difficulty": "intermedio",
+      "tags": [
+        "riflesso corneale"
+      ],
+      "question": "Afferente ed efferente del riflesso corneale?",
+      "answer": "Afferente V1; efferente VII.",
+      "explanation": "La risposta è la chiusura palpebrale."
+    },
+    {
+      "id": "nc_mcq_005",
+      "type": "multiple",
+      "topicId": "nervi_cranici",
+      "difficulty": "intermedio",
+      "tags": [
+        "glossofaringeo"
+      ],
+      "question": "Il gusto del terzo posteriore della lingua viaggia soprattutto con:",
+      "options": [
+        "VII",
+        "IX",
+        "X",
+        "XII"
+      ],
+      "correctIndex": 1,
+      "answer": "IX",
+      "explanation": "Il glossofaringeo trasporta sensibilità gustativa e generale dal terzo posteriore della lingua."
+    },
+    {
+      "id": "cerv_fc_001",
+      "type": "flashcard",
+      "topicId": "cervelletto",
+      "difficulty": "base",
+      "tags": [
+        "funzione"
+      ],
+      "question": "Funzione generale del cervelletto?",
+      "answer": "Coordinazione del movimento, equilibrio, postura, apprendimento motorio e temporizzazione.",
+      "explanation": "Non avvia direttamente il movimento volontario."
+    },
+    {
+      "id": "cerv_mcq_001",
+      "type": "multiple",
+      "topicId": "cervelletto",
+      "difficulty": "base",
+      "tags": [
+        "nuclei profondi"
+      ],
+      "question": "Quale nucleo cerebellare profondo è più laterale?",
+      "options": [
+        "Fastigio",
+        "Globoso",
+        "Emboliforme",
+        "Dentato"
+      ],
+      "correctIndex": 3,
+      "answer": "Dentato",
+      "explanation": "In senso medio-laterale: fastigio, globoso, emboliforme, dentato."
+    },
+    {
+      "id": "cerv_fc_002",
+      "type": "flashcard",
+      "topicId": "cervelletto",
+      "difficulty": "intermedio",
+      "tags": [
+        "peduncolo superiore"
+      ],
+      "question": "Funzione principale del peduncolo cerebellare superiore?",
+      "answer": "Veicola soprattutto efferenze cerebellari verso mesencefalo e talamo.",
+      "explanation": "È la principale via di uscita del cervelletto."
+    },
+    {
+      "id": "cerv_mcq_002",
+      "type": "multiple",
+      "topicId": "cervelletto",
+      "difficulty": "intermedio",
+      "tags": [
+        "vestibolocerebello"
+      ],
+      "question": "Il vestibolocerebello corrisponde soprattutto a:",
+      "options": [
+        "Lobo flocculonodulare",
+        "Verme anteriore",
+        "Emisferi laterali",
+        "Nucleo dentato soltanto"
+      ],
+      "correctIndex": 0,
+      "answer": "Lobo flocculonodulare",
+      "explanation": "È coinvolto in equilibrio e movimenti oculari."
+    },
+    {
+      "id": "cerv_fc_003",
+      "type": "flashcard",
+      "topicId": "cervelletto",
+      "difficulty": "intermedio",
+      "tags": [
+        "spinocerebello"
+      ],
+      "question": "Quali regioni costituiscono prevalentemente lo spinocerebello?",
+      "answer": "Verme e zona paravermiana.",
+      "explanation": "Importante per postura, locomozione e arti."
+    },
+    {
+      "id": "cerv_mcq_003",
+      "type": "multiple",
+      "topicId": "cervelletto",
+      "difficulty": "avanzato",
+      "tags": [
+        "Purkinje"
+      ],
+      "question": "Le cellule di Purkinje sono:",
+      "options": [
+        "Eccitatorie glutamatergiche",
+        "Inibitorie GABAergiche",
+        "Cellule gliali",
+        "Neuroni pseudounipolari"
+      ],
+      "correctIndex": 1,
+      "answer": "Inibitorie GABAergiche",
+      "explanation": "Proiettano ai nuclei profondi con azione inibitoria."
+    },
+    {
+      "id": "cerv_fc_004",
+      "type": "flashcard",
+      "topicId": "cervelletto",
+      "difficulty": "avanzato",
+      "tags": [
+        "fibre muscoidi",
+        "fibre rampicanti"
+      ],
+      "question": "Differenza tra fibre muscoidi e rampicanti?",
+      "answer": "Le muscoidi raggiungono cellule granulari; le rampicanti originano dall'oliva inferiore e contattano fortemente le Purkinje.",
+      "explanation": "Entrambe sono afferenze eccitatorie."
+    },
+    {
+      "id": "cerv_mcq_004",
+      "type": "multiple",
+      "topicId": "cervelletto",
+      "difficulty": "intermedio",
+      "tags": [
+        "lesioni"
+      ],
+      "question": "Le lesioni cerebellari producono deficit tipicamente:",
+      "options": [
+        "Ipsilaterali",
+        "Controlaterali",
+        "Solo bilaterali",
+        "Solo sensitivi"
+      ],
+      "correctIndex": 0,
+      "answer": "Ipsilaterali",
+      "explanation": "Per la doppia decussazione dei circuiti, molti segni sono ipsilaterali."
+    },
+    {
+      "id": "dien_fc_001",
+      "type": "flashcard",
+      "topicId": "diencefalo",
+      "difficulty": "base",
+      "tags": [
+        "talamo"
+      ],
+      "question": "Ruolo generale del talamo?",
+      "answer": "Grande stazione di relay sensitivo, motorio e associativo verso la corteccia.",
+      "explanation": "L'olfatto primario è la principale eccezione iniziale."
+    },
+    {
+      "id": "dien_mcq_001",
+      "type": "multiple",
+      "topicId": "diencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "VPM"
+      ],
+      "question": "Il VPM talamico riceve soprattutto informazioni sensitive da:",
+      "options": [
+        "Corpo",
+        "Volto",
+        "Retina",
+        "Coclea"
+      ],
+      "correctIndex": 1,
+      "answer": "Volto",
+      "explanation": "Il VPL riceve dal corpo."
+    },
+    {
+      "id": "dien_fc_002",
+      "type": "flashcard",
+      "topicId": "diencefalo",
+      "difficulty": "base",
+      "tags": [
+        "ipotalamo"
+      ],
+      "question": "Funzioni generali dell'ipotalamo?",
+      "answer": "Omeostasi, endocrino, autonomo, fame, sete, temperatura, sonno-veglia e comportamento riproduttivo.",
+      "explanation": "È connesso all'ipofisi e al sistema limbico."
+    },
+    {
+      "id": "dien_mcq_002",
+      "type": "multiple",
+      "topicId": "diencefalo",
+      "difficulty": "base",
+      "tags": [
+        "epitalamo"
+      ],
+      "question": "La ghiandola pineale appartiene a:",
+      "options": [
+        "Telencefalo",
+        "Epitalamo",
+        "Ponte",
+        "Bulbo"
+      ],
+      "correctIndex": 1,
+      "answer": "Epitalamo",
+      "explanation": "L'epitalamo comprende pineale e habenula."
+    },
+    {
+      "id": "dien_fc_003",
+      "type": "flashcard",
+      "topicId": "diencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "corpi mammillari"
+      ],
+      "question": "Ruolo dei corpi mammillari?",
+      "answer": "Nuclei ipotalamici del circuito limbico della memoria.",
+      "explanation": "Ricevono afferenze dall'ippocampo tramite fornice."
+    },
+    {
+      "id": "dien_mcq_003",
+      "type": "multiple",
+      "topicId": "diencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "genicolato laterale"
+      ],
+      "question": "Il corpo genicolato laterale è associato alla via:",
+      "options": [
+        "Uditiva",
+        "Visiva",
+        "Olfattiva",
+        "Vestibolare"
+      ],
+      "correctIndex": 1,
+      "answer": "Visiva",
+      "explanation": "Il corpo genicolato mediale è uditivo."
+    },
+    {
+      "id": "dien_fc_004",
+      "type": "flashcard",
+      "topicId": "diencefalo",
+      "difficulty": "avanzato",
+      "tags": [
+        "subtalamo"
+      ],
+      "question": "Importanza del nucleo subtalamico?",
+      "answer": "Componente dei circuiti dei nuclei della base per modulazione del movimento.",
+      "explanation": "Lesioni possono causare emiballismo controlaterale."
+    },
+    {
+      "id": "dien_mcq_004",
+      "type": "multiple",
+      "topicId": "diencefalo",
+      "difficulty": "avanzato",
+      "tags": [
+        "nuclei anteriori"
+      ],
+      "question": "I nuclei anteriori del talamo sono connessi soprattutto a:",
+      "options": [
+        "Circuiti limbici",
+        "Via uditiva primaria",
+        "Via corticospinale",
+        "Nervo ipoglosso"
+      ],
+      "correctIndex": 0,
+      "answer": "Circuiti limbici",
+      "explanation": "Fanno parte del circuito di Papez."
+    },
+    {
+      "id": "tel_fc_001",
+      "type": "flashcard",
+      "topicId": "telencefalo",
+      "difficulty": "base",
+      "tags": [
+        "lobi"
+      ],
+      "question": "Principali lobi della corteccia cerebrale?",
+      "answer": "Frontale, parietale, temporale, occipitale e insula.",
+      "explanation": "Il lobo limbico è spesso una suddivisione funzionale."
+    },
+    {
+      "id": "tel_mcq_001",
+      "type": "multiple",
+      "topicId": "telencefalo",
+      "difficulty": "base",
+      "tags": [
+        "area motoria"
+      ],
+      "question": "L'area motoria primaria si trova:",
+      "options": [
+        "Giro precentrale",
+        "Giro postcentrale",
+        "Giro temporale superiore",
+        "Cuneo"
+      ],
+      "correctIndex": 0,
+      "answer": "Giro precentrale",
+      "explanation": "Corrisponde in gran parte all'area 4."
+    },
+    {
+      "id": "tel_fc_002",
+      "type": "flashcard",
+      "topicId": "telencefalo",
+      "difficulty": "base",
+      "tags": [
+        "somatosensitiva"
+      ],
+      "question": "Dove si trova la corteccia somatosensitiva primaria?",
+      "answer": "Nel giro postcentrale del lobo parietale.",
+      "explanation": "Aree 3, 1 e 2 di Brodmann."
+    },
+    {
+      "id": "tel_mcq_002",
+      "type": "multiple",
+      "topicId": "telencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "Broca"
+      ],
+      "question": "L'area di Broca è classicamente localizzata:",
+      "options": [
+        "Giro frontale inferiore dell'emisfero dominante",
+        "Giro temporale superiore destro",
+        "Cuneo",
+        "Lobulo parietale superiore"
+      ],
+      "correctIndex": 0,
+      "answer": "Giro frontale inferiore dell'emisfero dominante",
+      "explanation": "Coinvolta nella produzione del linguaggio."
+    },
+    {
+      "id": "tel_fc_003",
+      "type": "flashcard",
+      "topicId": "telencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "Wernicke"
+      ],
+      "question": "Funzione associata all'area di Wernicke?",
+      "answer": "Comprensione del linguaggio.",
+      "explanation": "Si trova in regione temporo-parietale posteriore dell'emisfero dominante."
+    },
+    {
+      "id": "tel_mcq_003",
+      "type": "multiple",
+      "topicId": "telencefalo",
+      "difficulty": "base",
+      "tags": [
+        "corpo calloso"
+      ],
+      "question": "Il corpo calloso è:",
+      "options": [
+        "Una commissura interemisferica",
+        "Un nucleo talamico",
+        "Un ganglio autonomico",
+        "Un ventricolo"
+      ],
+      "correctIndex": 0,
+      "answer": "Una commissura interemisferica",
+      "explanation": "Connette aree corticali dei due emisferi."
+    },
+    {
+      "id": "tel_fc_004",
+      "type": "flashcard",
+      "topicId": "telencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "capsula interna"
+      ],
+      "question": "Principali porzioni della capsula interna?",
+      "answer": "Braccio anteriore, ginocchio, braccio posteriore, retrolenticolare e sottolenticolare.",
+      "explanation": "Separa caudato/talamo da nucleo lenticolare."
+    },
+    {
+      "id": "tel_mcq_004",
+      "type": "multiple",
+      "topicId": "telencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "radiazioni ottiche"
+      ],
+      "question": "Le radiazioni ottiche decorrono verso:",
+      "options": [
+        "Corteccia occipitale primaria",
+        "Corteccia motoria",
+        "Bulbo olfattivo",
+        "Nucleo dentato"
+      ],
+      "correctIndex": 0,
+      "answer": "Corteccia occipitale primaria",
+      "explanation": "Connettono corpo genicolato laterale e corteccia visiva primaria."
+    },
+    {
+      "id": "tel_fc_005",
+      "type": "flashcard",
+      "topicId": "telencefalo",
+      "difficulty": "avanzato",
+      "tags": [
+        "ansa di Meyer"
+      ],
+      "question": "Che cos'è l'ansa di Meyer?",
+      "answer": "Porzione temporale anteriore delle radiazioni ottiche contenente fibre del campo visivo superiore controlaterale.",
+      "explanation": "Lesioni temporali possono causare quadrantanopsia superiore controlaterale."
+    },
+    {
+      "id": "tel_mcq_005",
+      "type": "multiple",
+      "topicId": "telencefalo",
+      "difficulty": "intermedio",
+      "tags": [
+        "insula"
+      ],
+      "question": "L'insula è nascosta profondamente rispetto a:",
+      "options": [
+        "Opercoli frontale, parietale e temporale",
+        "Scissura calcarina",
+        "Fessura longitudinale",
+        "Tetto del quarto ventricolo"
+      ],
+      "correctIndex": 0,
+      "answer": "Opercoli frontale, parietale e temporale",
+      "explanation": "È nel fondo della scissura laterale."
+    },
+    {
+      "id": "base_fc_001",
+      "type": "flashcard",
+      "topicId": "nuclei_base",
+      "difficulty": "base",
+      "tags": [
+        "componenti"
+      ],
+      "question": "Quali strutture compongono classicamente i nuclei della base?",
+      "answer": "Caudato, putamen, globo pallido, substantia nigra e nucleo subtalamico.",
+      "explanation": "Caudato e putamen formano lo striato."
+    },
+    {
+      "id": "base_mcq_001",
+      "type": "multiple",
+      "topicId": "nuclei_base",
+      "difficulty": "base",
+      "tags": [
+        "striato"
+      ],
+      "question": "Lo striato è formato da:",
+      "options": [
+        "Caudato e putamen",
+        "Talamo e ipotalamo",
+        "Dentato e fastigio",
+        "Amigdala e ippocampo"
+      ],
+      "correctIndex": 0,
+      "answer": "Caudato e putamen",
+      "explanation": "È la principale porta d'ingresso dei circuiti dei nuclei della base."
+    },
+    {
+      "id": "base_fc_002",
+      "type": "flashcard",
+      "topicId": "nuclei_base",
+      "difficulty": "intermedio",
+      "tags": [
+        "via diretta"
+      ],
+      "question": "Effetto generale della via diretta?",
+      "answer": "Facilita l'esecuzione del movimento desiderato.",
+      "explanation": "Riduce l'inibizione talamica."
+    },
+    {
+      "id": "base_mcq_002",
+      "type": "multiple",
+      "topicId": "nuclei_base",
+      "difficulty": "intermedio",
+      "tags": [
+        "via indiretta"
+      ],
+      "question": "Effetto generale della via indiretta?",
+      "options": [
+        "Facilitare ogni movimento",
+        "Inibire movimenti indesiderati",
+        "Aumentare direttamente il dolore",
+        "Produrre liquor"
+      ],
+      "correctIndex": 1,
+      "answer": "Inibire movimenti indesiderati",
+      "explanation": "Aumenta l'inibizione talamica."
+    },
+    {
+      "id": "base_fc_003",
+      "type": "flashcard",
+      "topicId": "nuclei_base",
+      "difficulty": "intermedio",
+      "tags": [
+        "dopamina"
+      ],
+      "question": "Ruolo della dopamina nigrostriatale?",
+      "answer": "Facilita la via diretta tramite D1 e riduce la via indiretta tramite D2.",
+      "explanation": "Il risultato complessivo è pro-motorio."
+    },
+    {
+      "id": "base_mcq_003",
+      "type": "multiple",
+      "topicId": "nuclei_base",
+      "difficulty": "avanzato",
+      "tags": [
+        "emiballismo"
+      ],
+      "question": "Lesione del nucleo subtalamico può causare:",
+      "options": [
+        "Emiballismo controlaterale",
+        "Afasia di Wernicke",
+        "Cecità corticale bilaterale",
+        "Anosmia isolata"
+      ],
+      "correctIndex": 0,
+      "answer": "Emiballismo controlaterale",
+      "explanation": "È un movimento involontario ampio, spesso prossimale."
+    },
+    {
+      "id": "base_fc_004",
+      "type": "flashcard",
+      "topicId": "nuclei_base",
+      "difficulty": "avanzato",
+      "tags": [
+        "pallido"
+      ],
+      "question": "Differenza tra globo pallido interno ed esterno?",
+      "answer": "Il pallido interno è via di output; il pallido esterno è soprattutto parte della via indiretta.",
+      "explanation": "Il pallido interno inibisce tonicamente il talamo."
+    },
+    {
+      "id": "base_mcq_004",
+      "type": "multiple",
+      "topicId": "nuclei_base",
+      "difficulty": "intermedio",
+      "tags": [
+        "Parkinson"
+      ],
+      "question": "Nella malattia di Parkinson la degenerazione interessa classicamente:",
+      "options": [
+        "Substantia nigra pars compacta",
+        "Nucleo dentato",
+        "Corpo genicolato laterale",
+        "Nucleo ambiguo"
+      ],
+      "correctIndex": 0,
+      "answer": "Substantia nigra pars compacta",
+      "explanation": "La perdita dopaminergica altera i circuiti striatali."
+    },
+    {
+      "id": "limb_fc_001",
+      "type": "flashcard",
+      "topicId": "limbico",
+      "difficulty": "base",
+      "tags": [
+        "ippocampo"
+      ],
+      "question": "Funzione classicamente associata all'ippocampo?",
+      "answer": "Formazione e consolidamento della memoria dichiarativa.",
+      "explanation": "Particolarmente importante per nuove memorie episodiche."
+    },
+    {
+      "id": "limb_mcq_001",
+      "type": "multiple",
+      "topicId": "limbico",
+      "difficulty": "base",
+      "tags": [
+        "amigdala"
+      ],
+      "question": "L'amigdala è coinvolta soprattutto in:",
+      "options": [
+        "Elaborazione emotiva e salienza",
+        "Produzione del liquor",
+        "Controllo diretto del diaframma",
+        "Udito primario"
+      ],
+      "correctIndex": 0,
+      "answer": "Elaborazione emotiva e salienza",
+      "explanation": "Ha connessioni con ipotalamo, prefrontale e ippocampo."
+    },
+    {
+      "id": "limb_fc_002",
+      "type": "flashcard",
+      "topicId": "limbico",
+      "difficulty": "intermedio",
+      "tags": [
+        "Papez"
+      ],
+      "question": "Strutture del circuito di Papez?",
+      "answer": "Ippocampo, fornice, corpi mammillari, tratto mammillo-talamico, nuclei anteriori del talamo e giro del cingolo.",
+      "explanation": "Circuito classico di memoria ed emozioni."
+    },
+    {
+      "id": "limb_mcq_002",
+      "type": "multiple",
+      "topicId": "limbico",
+      "difficulty": "intermedio",
+      "tags": [
+        "fornice"
+      ],
+      "question": "Il fornice connette soprattutto:",
+      "options": [
+        "Ippocampo e corpi mammillari",
+        "Corteccia visiva e retina",
+        "Cervelletto e midollo",
+        "Ponte e coclea"
+      ],
+      "correctIndex": 0,
+      "answer": "Ippocampo e corpi mammillari",
+      "explanation": "È una principale via efferente dell'ippocampo."
+    },
+    {
+      "id": "limb_fc_003",
+      "type": "flashcard",
+      "topicId": "limbico",
+      "difficulty": "intermedio",
+      "tags": [
+        "olfatto"
+      ],
+      "question": "Perché l'olfatto è particolare?",
+      "answer": "Raggiunge aree corticali primarie senza relay talamico obbligato iniziale.",
+      "explanation": "Ha forti connessioni limbiche."
+    },
+    {
+      "id": "limb_mcq_003",
+      "type": "multiple",
+      "topicId": "limbico",
+      "difficulty": "avanzato",
+      "tags": [
+        "uncus"
+      ],
+      "question": "L'uncus appartiene principalmente a:",
+      "options": [
+        "Lobo temporale mediale",
+        "Lobo occipitale laterale",
+        "Bulbo dorsale",
+        "Cervelletto laterale"
+      ],
+      "correctIndex": 0,
+      "answer": "Lobo temporale mediale",
+      "explanation": "L'erniazione uncale può comprimere il III nervo."
+    },
+    {
+      "id": "limb_fc_004",
+      "type": "flashcard",
+      "topicId": "limbico",
+      "difficulty": "intermedio",
+      "tags": [
+        "giro cingolo"
+      ],
+      "question": "Quale ruolo ha il giro del cingolo?",
+      "answer": "Integra aspetti cognitivi, emotivi, motivazionali e autonomici del comportamento.",
+      "explanation": "È connesso a corteccia prefrontale e strutture limbiche."
+    },
+    {
+      "id": "liq_fc_001",
+      "type": "flashcard",
+      "topicId": "meningi_liquor",
+      "difficulty": "base",
+      "tags": [
+        "meningi"
+      ],
+      "question": "Quali sono le tre meningi, dall'esterno all'interno?",
+      "answer": "Dura madre, aracnoide e pia madre.",
+      "explanation": "La pia aderisce alla superficie del SNC."
+    },
+    {
+      "id": "liq_mcq_001",
+      "type": "multiple",
+      "topicId": "meningi_liquor",
+      "difficulty": "base",
+      "tags": [
+        "liquor"
+      ],
+      "question": "Il liquor si trova principalmente nello spazio:",
+      "options": [
+        "Epidurale cranico",
+        "Subdurale",
+        "Subaracnoideo",
+        "Sottopiale virtuale"
+      ],
+      "correctIndex": 2,
+      "answer": "Subaracnoideo",
+      "explanation": "Circola nei ventricoli e nello spazio subaracnoideo."
+    },
+    {
+      "id": "liq_fc_002",
+      "type": "flashcard",
+      "topicId": "meningi_liquor",
+      "difficulty": "intermedio",
+      "tags": [
+        "ventricoli"
+      ],
+      "question": "Percorso del liquor dai ventricoli laterali allo spazio subaracnoideo?",
+      "answer": "Ventricoli laterali → forami interventricolari → III ventricolo → acquedotto cerebrale → IV ventricolo → forami di Magendie e Luschka → spazio subaracnoideo.",
+      "explanation": "Il riassorbimento avviene tramite granulazioni aracnoidee."
+    },
+    {
+      "id": "liq_mcq_002",
+      "type": "multiple",
+      "topicId": "meningi_liquor",
+      "difficulty": "intermedio",
+      "tags": [
+        "acquedotto"
+      ],
+      "question": "L'acquedotto cerebrale collega:",
+      "options": [
+        "Ventricoli laterali e III",
+        "III e IV ventricolo",
+        "IV ventricolo e canale centrale",
+        "Spazio subdurale e subaracnoideo"
+      ],
+      "correctIndex": 1,
+      "answer": "III e IV ventricolo",
+      "explanation": "È situato nel mesencefalo."
+    },
+    {
+      "id": "liq_fc_003",
+      "type": "flashcard",
+      "topicId": "meningi_liquor",
+      "difficulty": "intermedio",
+      "tags": [
+        "plessi corioidei"
+      ],
+      "question": "Funzione dei plessi corioidei?",
+      "answer": "Producono la maggior parte del liquor cefalorachidiano.",
+      "explanation": "Sono formati da epitelio ependimale specializzato e capillari."
+    },
+    {
+      "id": "liq_mcq_003",
+      "type": "multiple",
+      "topicId": "meningi_liquor",
+      "difficulty": "avanzato",
+      "tags": [
+        "epidurale"
+      ],
+      "question": "Un ematoma epidurale cranico è spesso associato a lesione di:",
+      "options": [
+        "Arteria meningea media",
+        "Arteria cerebrale anteriore",
+        "Vena giugulare interna",
+        "Seno sagittale inferiore"
+      ],
+      "correctIndex": 0,
+      "answer": "Arteria meningea media",
+      "explanation": "Classicamente può seguire fratture temporali/pterion."
+    },
+    {
+      "id": "liq_fc_004",
+      "type": "flashcard",
+      "topicId": "meningi_liquor",
+      "difficulty": "avanzato",
+      "tags": [
+        "barriera"
+      ],
+      "question": "Che cos'è la barriera ematoencefalica?",
+      "answer": "Una barriera selettiva tra sangue e parenchima nervoso basata su endotelio capillare con giunzioni serrate, membrana basale e supporto astrocitario.",
+      "explanation": "Limita il passaggio di molte sostanze al SNC."
+    },
+    {
+      "id": "vasc_fc_001",
+      "type": "flashcard",
+      "topicId": "vascolarizzazione",
+      "difficulty": "base",
+      "tags": [
+        "Willis"
+      ],
+      "question": "Che cos'è il poligono di Willis?",
+      "answer": "Un circuito arterioso anastomotico alla base dell'encefalo tra circolazione carotidea e vertebro-basilare.",
+      "explanation": "Comprende comunicanti anteriori e posteriori."
+    },
+    {
+      "id": "vasc_mcq_001",
+      "type": "multiple",
+      "topicId": "vascolarizzazione",
+      "difficulty": "base",
+      "tags": [
+        "MCA"
+      ],
+      "question": "L'arteria cerebrale media irrora prevalentemente:",
+      "options": [
+        "Superficie laterale degli emisferi",
+        "Superficie mediale fronto-parietale soltanto",
+        "Cervelletto inferiore",
+        "Midollo sacrale"
+      ],
+      "correctIndex": 0,
+      "answer": "Superficie laterale degli emisferi",
+      "explanation": "Spesso coinvolge deficit facio-brachiali controlaterali."
+    },
+    {
+      "id": "vasc_fc_002",
+      "type": "flashcard",
+      "topicId": "vascolarizzazione",
+      "difficulty": "intermedio",
+      "tags": [
+        "ACA"
+      ],
+      "question": "Territorio principale dell'arteria cerebrale anteriore?",
+      "answer": "Superficie mediale fronto-parietale, inclusa rappresentazione dell'arto inferiore.",
+      "explanation": "Lesioni ACA danno deficit prevalente all'arto inferiore controlaterale."
+    },
+    {
+      "id": "vasc_mcq_002",
+      "type": "multiple",
+      "topicId": "vascolarizzazione",
+      "difficulty": "intermedio",
+      "tags": [
+        "PCA"
+      ],
+      "question": "Lesione dell'arteria cerebrale posteriore può causare:",
+      "options": [
+        "Emianopsia omonima controlaterale",
+        "Paralisi faciale periferica isolata",
+        "Tunnel carpale",
+        "Abolizione riflesso rotuleo"
+      ],
+      "correctIndex": 0,
+      "answer": "Emianopsia omonima controlaterale",
+      "explanation": "La PCA irrora la corteccia visiva primaria."
+    },
+    {
+      "id": "vasc_fc_003",
+      "type": "flashcard",
+      "topicId": "vascolarizzazione",
+      "difficulty": "intermedio",
+      "tags": [
+        "aneurismi"
+      ],
+      "question": "Perché gli aneurismi della comunicante anteriore sono importanti?",
+      "answer": "Possono causare emorragia subaracnoidea e alterazioni cognitive/comportamentali frontali.",
+      "explanation": "È una sede frequente di aneurismi intracranici."
+    },
+    {
+      "id": "vasc_mcq_003",
+      "type": "multiple",
+      "topicId": "vascolarizzazione",
+      "difficulty": "avanzato",
+      "tags": [
+        "Wallenberg"
+      ],
+      "question": "La sindrome bulbare laterale è associata a occlusione di:",
+      "options": [
+        "PICA o arteria vertebrale",
+        "ACA",
+        "Comunicante anteriore",
+        "Lenticolostriata mediale"
+      ],
+      "correctIndex": 0,
+      "answer": "PICA o arteria vertebrale",
+      "explanation": "Coinvolge strutture laterali del bulbo."
+    },
+    {
+      "id": "vasc_fc_004",
+      "type": "flashcard",
+      "topicId": "vascolarizzazione",
+      "difficulty": "avanzato",
+      "tags": [
+        "lenticolostriate"
+      ],
+      "question": "Quali strutture irrorano le arterie lenticolostriate?",
+      "answer": "Porzioni profonde dei nuclei della base e della capsula interna.",
+      "explanation": "Sono rami perforanti coinvolti in ictus lacunari."
+    },
+    {
+      "id": "vasc_mcq_004",
+      "type": "multiple",
+      "topicId": "vascolarizzazione",
+      "difficulty": "intermedio",
+      "tags": [
+        "seno sagittale superiore"
+      ],
+      "question": "Il seno sagittale superiore drena soprattutto verso:",
+      "options": [
+        "Confluenza dei seni",
+        "Ventricoli laterali",
+        "Arteria basilare",
+        "Ganglio trigeminale"
+      ],
+      "correctIndex": 0,
+      "answer": "Confluenza dei seni",
+      "explanation": "È un importante seno venoso durale."
+    },
+    {
+      "id": "sna_fc_001",
+      "type": "flashcard",
+      "topicId": "sna",
+      "difficulty": "base",
+      "tags": [
+        "simpatico",
+        "parasimpatico"
+      ],
+      "question": "Differenza anatomica generale tra simpatico e parasimpatico?",
+      "answer": "Il simpatico è toraco-lombare; il parasimpatico è cranio-sacrale.",
+      "explanation": "Il simpatico origina soprattutto da T1-L2."
+    },
+    {
+      "id": "sna_mcq_001",
+      "type": "multiple",
+      "topicId": "sna",
+      "difficulty": "base",
+      "tags": [
+        "simpatico"
+      ],
+      "question": "I neuroni pregangliari simpatici si trovano principalmente:",
+      "options": [
+        "Colonna intermedio-laterale T1-L2",
+        "Gangli dorsali",
+        "Corteccia occipitale",
+        "Nucleo dentato"
+      ],
+      "correctIndex": 0,
+      "answer": "Colonna intermedio-laterale T1-L2",
+      "explanation": "Le fibre escono tramite radici ventrali e rami comunicanti bianchi."
+    },
+    {
+      "id": "sna_fc_002",
+      "type": "flashcard",
+      "topicId": "sna",
+      "difficulty": "intermedio",
+      "tags": [
+        "parasimpatico craniale"
+      ],
+      "question": "Quali nervi cranici veicolano fibre parasimpatiche?",
+      "answer": "III, VII, IX e X.",
+      "explanation": "Il vago fornisce una grande quota parasimpatica viscerale."
+    },
+    {
+      "id": "sna_mcq_002",
+      "type": "multiple",
+      "topicId": "sna",
+      "difficulty": "intermedio",
+      "tags": [
+        "vago"
+      ],
+      "question": "Il principale nervo parasimpatico per molti organi toraco-addominali è:",
+      "options": [
+        "Vago",
+        "Ipoglosso",
+        "Accessorio",
+        "Ottico"
+      ],
+      "correctIndex": 0,
+      "answer": "Vago",
+      "explanation": "Il X trasporta importanti fibre parasimpatiche viscerali."
+    },
+    {
+      "id": "sna_fc_003",
+      "type": "flashcard",
+      "topicId": "sna",
+      "difficulty": "avanzato",
+      "tags": [
+        "gangli prevertebrali"
+      ],
+      "question": "Che cosa sono i gangli prevertebrali?",
+      "answer": "Gangli simpatici anteriori alla colonna associati ai plessi addominali, come celiaco e mesenterici.",
+      "explanation": "Ricevono fibre tramite nervi splancnici."
+    },
+    {
+      "id": "sna_mcq_003",
+      "type": "multiple",
+      "topicId": "sna",
+      "difficulty": "intermedio",
+      "tags": [
+        "pupilla"
+      ],
+      "question": "La costrizione pupillare è mediata da fibre parasimpatiche del:",
+      "options": [
+        "III",
+        "V",
+        "VI",
+        "XII"
+      ],
+      "correctIndex": 0,
+      "answer": "III",
+      "explanation": "Passano dal nucleo di Edinger-Westphal al ganglio ciliare."
+    },
+    {
+      "id": "sna_fc_004",
+      "type": "flashcard",
+      "topicId": "sna",
+      "difficulty": "intermedio",
+      "tags": [
+        "rami comunicanti"
+      ],
+      "question": "Differenza tra ramo comunicante bianco e grigio?",
+      "answer": "Il bianco trasporta fibre simpatiche pregangliari mielinizzate; il grigio fibre postgangliari amieliniche.",
+      "explanation": "I rami bianchi sono presenti solo nei livelli toraco-lombari."
+    },
+    {
+      "id": "sna_mcq_004",
+      "type": "multiple",
+      "topicId": "sna",
+      "difficulty": "avanzato",
+      "tags": [
+        "midriasi"
+      ],
+      "question": "La dilatazione pupillare dipende soprattutto da:",
+      "options": [
+        "Simpatico cervicale superiore",
+        "Nervo ottico",
+        "Nervo trocleare",
+        "Nucleo ambiguo"
+      ],
+      "correctIndex": 0,
+      "answer": "Simpatico cervicale superiore",
+      "explanation": "Le fibre simpatiche postgangliari originano dal ganglio cervicale superiore."
+    },
+    {
+      "id": "clin_fc_001",
+      "type": "flashcard",
+      "topicId": "clinica",
+      "difficulty": "base",
+      "tags": [
+        "motoneurone superiore"
+      ],
+      "question": "Segni di lesione del motoneurone superiore?",
+      "answer": "Debolezza, spasticità, iperreflessia, clono e Babinski.",
+      "explanation": "Il motoneurone inferiore causa ipotonia, iporeflessia, atrofia e fascicolazioni."
+    },
+    {
+      "id": "clin_mcq_001",
+      "type": "multiple",
+      "topicId": "clinica",
+      "difficulty": "base",
+      "tags": [
+        "Babinski"
+      ],
+      "question": "Il segno di Babinski patologico nell'adulto indica lesione di:",
+      "options": [
+        "Vie corticospinali",
+        "Nervo olfattivo",
+        "Sistema vestibolare periferico soltanto",
+        "Plessi corioidei"
+      ],
+      "correctIndex": 0,
+      "answer": "Vie corticospinali",
+      "explanation": "È un segno piramidale."
+    },
+    {
+      "id": "clin_fc_002",
+      "type": "flashcard",
+      "topicId": "clinica",
+      "difficulty": "intermedio",
+      "tags": [
+        "Brown-Sequard"
+      ],
+      "question": "Che cos'è la sindrome di Brown-Séquard?",
+      "answer": "Emisezione midollare con deficit motorio/propriocettivo ipsilaterale e perdita termo-dolorifica controlaterale.",
+      "explanation": "Dipende dalle diverse decussazioni delle vie."
+    },
+    {
+      "id": "clin_mcq_002",
+      "type": "multiple",
+      "topicId": "clinica",
+      "difficulty": "intermedio",
+      "tags": [
+        "afasia"
+      ],
+      "question": "Lesione dell'area di Broca dominante produce tipicamente:",
+      "options": [
+        "Afasia non fluente",
+        "Afasia fluente con comprensione alterata",
+        "Cecità monoculare",
+        "Atassia pura"
+      ],
+      "correctIndex": 0,
+      "answer": "Afasia non fluente",
+      "explanation": "La comprensione è relativamente più preservata."
+    },
+    {
+      "id": "clin_fc_003",
+      "type": "flashcard",
+      "topicId": "clinica",
+      "difficulty": "intermedio",
+      "tags": [
+        "atassia"
+      ],
+      "question": "Segni di lesione cerebellare?",
+      "answer": "Atassia, dismetria, tremore intenzionale, disdiadococinesia, nistagmo e andatura a base allargata.",
+      "explanation": "I deficit sono spesso ipsilaterali."
+    },
+    {
+      "id": "clin_mcq_003",
+      "type": "multiple",
+      "topicId": "clinica",
+      "difficulty": "avanzato",
+      "tags": [
+        "Wallenberg"
+      ],
+      "question": "Nella sindrome bulbare laterale, disfagia e disfonia dipendono da lesione di:",
+      "options": [
+        "Nucleo ambiguo",
+        "Nucleo caudato",
+        "Giro precentrale",
+        "Corpo genicolato laterale"
+      ],
+      "correctIndex": 0,
+      "answer": "Nucleo ambiguo",
+      "explanation": "Il nucleo ambiguo contribuisce a faringe e laringe tramite IX e X."
+    },
+    {
+      "id": "clin_fc_004",
+      "type": "flashcard",
+      "topicId": "clinica",
+      "difficulty": "avanzato",
+      "tags": [
+        "erniazione uncale"
+      ],
+      "question": "Segno precoce di erniazione uncale con compressione del III nervo?",
+      "answer": "Midriasi omolaterale con alterata reattività pupillare.",
+      "explanation": "Le fibre parasimpatiche superficiali del III sono vulnerabili."
+    },
+    {
+      "id": "clin_mcq_004",
+      "type": "multiple",
+      "topicId": "clinica",
+      "difficulty": "intermedio",
+      "tags": [
+        "neglect"
+      ],
+      "question": "Il neglect spaziale è più spesso associato a lesioni del:",
+      "options": [
+        "Lobo parietale destro",
+        "Bulbo mediale",
+        "Cervelletto sinistro",
+        "Nervo ottico destro"
+      ],
+      "correctIndex": 0,
+      "answer": "Lobo parietale destro",
+      "explanation": "Spesso riguarda lo spazio sinistro dopo lesione parietale destra."
+    },
+    {
+      "id": "clin_fc_005",
+      "type": "flashcard",
+      "topicId": "clinica",
+      "difficulty": "intermedio",
+      "tags": [
+        "lesione capsula interna"
+      ],
+      "question": "Quale quadro può dare una lesione della capsula interna?",
+      "answer": "Emiparesi controlaterale spesso marcata, talvolta con deficit sensitivi se coinvolto il braccio posteriore.",
+      "explanation": "La capsula interna concentra molte fibre motorie e sensitive."
+    },
+    {
+      "id": "clin_mcq_005",
+      "type": "multiple",
+      "topicId": "clinica",
+      "difficulty": "avanzato",
+      "tags": [
+        "sindrome midollare centrale"
+      ],
+      "question": "Una lesione midollare centrale tende a compromettere inizialmente:",
+      "options": [
+        "Fibre spinotalamiche decussanti e arti superiori più degli inferiori",
+        "Solo il nervo ottico",
+        "Solo la memoria dichiarativa",
+        "Solo la via olfattiva"
+      ],
+      "correctIndex": 0,
+      "answer": "Fibre spinotalamiche decussanti e arti superiori più degli inferiori",
+      "explanation": "Le fibre per gli arti superiori sono più mediali nella somatotopia corticospinale cervicale."
+    }
+  ]
+}

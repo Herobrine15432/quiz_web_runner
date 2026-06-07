@@ -1,0 +1,1268 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NeuroQuiz — Flashcards e Quiz</title>
+  <meta name="description" content="Interfaccia locale per flashcards e quiz a risposta multipla configurabile da JSON." />
+  <style>
+    :root {
+      --accent: #6d5dfc;
+      --accent-2: #00d4ff;
+      --bg: #090b17;
+      --panel: rgba(255,255,255,.085);
+      --panel-strong: rgba(255,255,255,.14);
+      --text: #f7f7fb;
+      --muted: #b8bfd6;
+      --danger: #ff5c7a;
+      --ok: #28d17c;
+      --warning: #ffd166;
+      --shadow: 0 22px 65px rgba(0,0,0,.35);
+      --radius: 28px;
+      --radius-sm: 16px;
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      min-height: 100%;
+      background:
+        radial-gradient(circle at 15% 10%, color-mix(in srgb, var(--accent) 42%, transparent), transparent 34rem),
+        radial-gradient(circle at 88% 8%, rgba(0,212,255,.26), transparent 31rem),
+        radial-gradient(circle at 54% 95%, rgba(255,209,102,.12), transparent 28rem),
+        var(--bg);
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    button, input, select {
+      font: inherit;
+    }
+
+    button {
+      border: 0;
+      cursor: pointer;
+    }
+
+    .app-shell {
+      width: min(1180px, calc(100% - 28px));
+      margin: 0 auto;
+      padding: 24px 0 46px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 22px;
+      align-items: center;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo {
+      width: 54px;
+      height: 54px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      background:
+        linear-gradient(135deg, color-mix(in srgb, var(--accent) 88%, white 12%), var(--accent-2));
+      box-shadow: 0 18px 50px color-mix(in srgb, var(--accent) 36%, transparent);
+      font-size: 28px;
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 4.2rem);
+      letter-spacing: -.07em;
+      line-height: .92;
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 64ch;
+    }
+
+    .status-pill {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      padding: 12px 14px;
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      backdrop-filter: blur(16px);
+      box-shadow: var(--shadow);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 99px;
+      background: var(--ok);
+      box-shadow: 0 0 0 5px rgba(40,209,124,.14);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .panel {
+      background: linear-gradient(180deg, rgba(255,255,255,.11), rgba(255,255,255,.07));
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(20px);
+    }
+
+    .workspace {
+      padding: 18px;
+      min-height: 650px;
+    }
+
+    .sidebar {
+      padding: 18px;
+      position: sticky;
+      top: 18px;
+    }
+
+    .toolbar {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      padding: 5px;
+      background: rgba(0,0,0,.21);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 999px;
+      gap: 4px;
+    }
+
+    .segmented button {
+      color: var(--muted);
+      background: transparent;
+      border-radius: 999px;
+      padding: 10px 14px;
+      transition: .18s ease;
+    }
+
+    .segmented button.active {
+      color: white;
+      background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 88%, white 8%), color-mix(in srgb, var(--accent-2) 65%, var(--accent)));
+      box-shadow: 0 10px 26px color-mix(in srgb, var(--accent) 25%, transparent);
+    }
+
+    .filters {
+      display: grid;
+      grid-template-columns: minmax(140px, 210px) 1fr;
+      gap: 10px;
+    }
+
+    .input, .select {
+      width: 100%;
+      color: var(--text);
+      background: rgba(0,0,0,.23);
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 15px;
+      padding: 11px 12px;
+      outline: none;
+    }
+
+    .input:focus, .select:focus {
+      border-color: color-mix(in srgb, var(--accent) 72%, white 10%);
+      box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 17%, transparent);
+    }
+
+    .select option {
+      background: #101324;
+      color: white;
+    }
+
+    .ghost {
+      background: rgba(255,255,255,.08);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 16px;
+      padding: 11px 13px;
+      transition: .18s ease;
+    }
+
+    .ghost:hover {
+      background: rgba(255,255,255,.13);
+      transform: translateY(-1px);
+    }
+
+    .primary {
+      color: white;
+      border-radius: 18px;
+      padding: 12px 16px;
+      background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 90%, white 8%), color-mix(in srgb, var(--accent-2) 64%, var(--accent)));
+      box-shadow: 0 14px 30px color-mix(in srgb, var(--accent) 28%, transparent);
+    }
+
+    .main-card {
+      position: relative;
+      min-height: 455px;
+      border-radius: calc(var(--radius) - 6px);
+      background:
+        linear-gradient(145deg, rgba(255,255,255,.12), rgba(255,255,255,.055)),
+        radial-gradient(circle at 0 0, color-mix(in srgb, var(--accent) 25%, transparent), transparent 35rem);
+      border: 1px solid rgba(255,255,255,.14);
+      overflow: hidden;
+    }
+
+    .screen {
+      display: none;
+      height: 100%;
+      min-height: 455px;
+      padding: 24px;
+    }
+
+    .screen.active {
+      display: block;
+      animation: fadeIn .22s ease both;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(7px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+      align-items: center;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 999px;
+      padding: 7px 10px;
+      background: rgba(255,255,255,.09);
+      border: 1px solid rgba(255,255,255,.11);
+      color: var(--muted);
+      font-size: .86rem;
+    }
+
+    .difficulty-base { color: #a7f3d0; }
+    .difficulty-intermedio { color: #fde68a; }
+    .difficulty-avanzato { color: #fca5a5; }
+
+    .flashcard-stage {
+      perspective: 1200px;
+      min-height: 310px;
+    }
+
+    .flashcard {
+      min-height: 310px;
+      border-radius: 26px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform .55s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .flashcard.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .face {
+      position: absolute;
+      inset: 0;
+      padding: clamp(22px, 4vw, 38px);
+      border-radius: 26px;
+      background:
+        linear-gradient(145deg, rgba(8,11,28,.82), rgba(18,22,48,.62));
+      border: 1px solid rgba(255,255,255,.13);
+      backface-visibility: hidden;
+      display: grid;
+      align-content: center;
+      gap: 18px;
+    }
+
+    .face.back {
+      transform: rotateY(180deg);
+    }
+
+    .eyebrow {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      font-size: .76rem;
+      font-weight: 700;
+    }
+
+    .question-text {
+      font-size: clamp(1.45rem, 3.4vw, 2.35rem);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+      max-width: 850px;
+    }
+
+    .answer-text {
+      font-size: clamp(1.25rem, 2.6vw, 1.9rem);
+      line-height: 1.22;
+      letter-spacing: -.025em;
+    }
+
+    .explanation {
+      color: var(--muted);
+      line-height: 1.55;
+      max-width: 72ch;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .action-group {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .quiz-title {
+      font-size: clamp(1.35rem, 3vw, 2.15rem);
+      line-height: 1.18;
+      letter-spacing: -.04em;
+      margin-bottom: 18px;
+    }
+
+    .options {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .option {
+      width: 100%;
+      text-align: left;
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 12px;
+      align-items: center;
+      padding: 14px;
+      color: var(--text);
+      background: rgba(0,0,0,.22);
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 18px;
+      transition: .18s ease;
+    }
+
+    .option:hover {
+      background: rgba(255,255,255,.1);
+      transform: translateY(-1px);
+    }
+
+    .option:disabled {
+      cursor: default;
+      opacity: .95;
+    }
+
+    .letter {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: rgba(255,255,255,.1);
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .option.correct {
+      border-color: color-mix(in srgb, var(--ok) 72%, white 5%);
+      background: color-mix(in srgb, var(--ok) 21%, transparent);
+    }
+
+    .option.wrong {
+      border-color: color-mix(in srgb, var(--danger) 68%, white 5%);
+      background: color-mix(in srgb, var(--danger) 20%, transparent);
+    }
+
+    .feedback {
+      display: none;
+      margin-top: 18px;
+      padding: 16px;
+      border-radius: 18px;
+      background: rgba(0,0,0,.22);
+      border: 1px solid rgba(255,255,255,.13);
+      line-height: 1.55;
+    }
+
+    .feedback.show {
+      display: block;
+    }
+
+    .progress-wrap {
+      margin: 16px 0 14px;
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: .88rem;
+      margin-bottom: 8px;
+    }
+
+    .progress {
+      height: 10px;
+      border-radius: 99px;
+      overflow: hidden;
+      background: rgba(0,0,0,.26);
+    }
+
+    .progress > span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      transition: width .24s ease;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 14px 0 16px;
+    }
+
+    .stat {
+      padding: 14px;
+      background: rgba(0,0,0,.18);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 18px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.5rem;
+      letter-spacing: -.04em;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: .83rem;
+    }
+
+    .section-title {
+      margin: 20px 0 10px;
+      font-size: .92rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .13em;
+      font-weight: 800;
+    }
+
+    .topic-list {
+      display: grid;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .topic-item {
+      display: grid;
+      gap: 4px;
+      padding: 12px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.09);
+    }
+
+    .topic-item b {
+      font-size: .94rem;
+    }
+
+    .topic-item small {
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .file-drop {
+      display: grid;
+      gap: 10px;
+      padding: 14px;
+      border: 1px dashed rgba(255,255,255,.25);
+      border-radius: 18px;
+      background: rgba(0,0,0,.15);
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .file-drop.drag {
+      border-color: var(--accent-2);
+      background: color-mix(in srgb, var(--accent) 18%, transparent);
+    }
+
+    .file-drop input {
+      display: none;
+    }
+
+    .empty {
+      display: grid;
+      place-items: center;
+      text-align: center;
+      min-height: 370px;
+      gap: 10px;
+      color: var(--muted);
+    }
+
+    .empty strong {
+      color: var(--text);
+      font-size: 1.35rem;
+    }
+
+    .kbd {
+      padding: 2px 7px;
+      border-radius: 7px;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.13);
+      color: var(--text);
+      font-size: .8rem;
+    }
+
+    .toast {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      width: min(420px, calc(100vw - 32px));
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: rgba(16,19,36,.92);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,.14);
+      box-shadow: var(--shadow);
+      transform: translateY(20px);
+      opacity: 0;
+      pointer-events: none;
+      transition: .22s ease;
+      backdrop-filter: blur(20px);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 980px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .status-pill {
+        width: fit-content;
+      }
+
+      .toolbar {
+        grid-template-columns: 1fr;
+      }
+
+      .filters {
+        grid-template-columns: 1fr;
+      }
+
+      .actions {
+        justify-content: stretch;
+      }
+
+      .action-group, .actions button {
+        width: 100%;
+      }
+
+      .action-group button {
+        flex: 1;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🧠</div>
+        <div>
+          <h1 id="appTitle">NeuroQuiz</h1>
+          <p class="subtitle" id="appSubtitle">Flashcards e quiz a risposta multipla per Neuroanatomia.</p>
+        </div>
+      </div>
+      <div class="status-pill" title="Stato caricamento JSON">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="loadStatus">Caricamento config…</span>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="panel workspace">
+        <div class="toolbar" aria-label="Comandi principali">
+          <div class="segmented" role="tablist" aria-label="Modalità studio">
+            <button id="modeFlashcards" class="active" type="button" role="tab" aria-selected="true">Flashcards</button>
+            <button id="modeQuiz" type="button" role="tab" aria-selected="false">Quiz</button>
+          </div>
+
+          <div class="filters">
+            <select id="topicFilter" class="select" aria-label="Filtra per argomento">
+              <option value="all">Tutti gli argomenti</option>
+            </select>
+            <input id="searchInput" class="input" type="search" placeholder="Cerca per testo, tag, argomento…" />
+          </div>
+
+          <button id="shuffleBtn" class="ghost" type="button">Mescola</button>
+        </div>
+
+        <article class="main-card">
+          <section id="flashcardScreen" class="screen active" aria-live="polite">
+            <div id="flashcardContent"></div>
+          </section>
+
+          <section id="quizScreen" class="screen" aria-live="polite">
+            <div id="quizContent"></div>
+          </section>
+        </article>
+
+        <div class="actions">
+          <div class="action-group">
+            <button id="prevBtn" class="ghost" type="button">← Precedente</button>
+            <button id="nextBtn" class="primary" type="button">Successiva →</button>
+          </div>
+          <div class="action-group">
+            <button id="reviewBtn" class="ghost" type="button">Da ripassare</button>
+            <button id="knownBtn" class="ghost" type="button">La so</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel sidebar">
+        <div>
+          <h2>Sessione</h2>
+          <div class="progress-wrap">
+            <div class="progress-label">
+              <span id="progressText">0 / 0</span>
+              <span id="progressPct">0%</span>
+            </div>
+            <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat"><strong id="scoreStat">0%</strong><span>accuratezza quiz</span></div>
+            <div class="stat"><strong id="knownStat">0</strong><span>flashcards note</span></div>
+            <div class="stat"><strong id="reviewStat">0</strong><span>da ripassare</span></div>
+            <div class="stat"><strong id="countStat">0</strong><span>item filtrati</span></div>
+          </div>
+
+          <button id="resetBtn" class="ghost" type="button" style="width:100%">Reset progressi locali</button>
+        </div>
+
+        <div class="section-title">Config JSON</div>
+        <label id="dropZone" class="file-drop">
+          <input id="jsonFileInput" type="file" accept="application/json,.json" />
+          <b>Carica un altro JSON</b>
+          <span>Puoi cliccare qui o trascinare un file compatibile. L’HTML prova prima a leggere <code>neuroquiz_config.json</code>.</span>
+        </label>
+
+        <div class="section-title">Argomenti</div>
+        <div id="topicList" class="topic-list"></div>
+
+        <div class="section-title">Scorciatoie</div>
+        <p class="explanation">
+          <span class="kbd">Spazio</span> gira la flashcard ·
+          <span class="kbd">←</span>/<span class="kbd">→</span> navigano ·
+          <span class="kbd">1</span>-<span class="kbd">4</span> rispondono al quiz.
+        </p>
+      </aside>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const CONFIG_URL = "neuroquiz_config.json";
+    const STORAGE_KEY = "neuroquiz_progress_v1";
+
+    const FALLBACK_CONFIG = {
+      app: {
+        title: "NeuroQuiz",
+        subtitle: "Config di emergenza. Per usare tutti i contenuti, carica neuroquiz_config.json.",
+        accentColor: "#6d5dfc",
+        passThreshold: 75,
+        shuffleOnStart: false,
+        persistProgress: true
+      },
+      topics: [{ id: "demo", name: "Demo", description: "Esempio minimale." }],
+      items: [{
+        id: "demo_001",
+        type: "flashcard",
+        topicId: "demo",
+        difficulty: "base",
+        tags: ["demo"],
+        question: "Come carico il JSON completo?",
+        answer: "Apri questa pagina da un piccolo server locale oppure usa il riquadro “Carica un altro JSON”.",
+        explanation: "Esempio: nella cartella dei file puoi eseguire: python -m http.server 8000"
+      }]
+    };
+
+    const els = {
+      appTitle: document.getElementById("appTitle"),
+      appSubtitle: document.getElementById("appSubtitle"),
+      loadStatus: document.getElementById("loadStatus"),
+      statusDot: document.getElementById("statusDot"),
+      modeFlashcards: document.getElementById("modeFlashcards"),
+      modeQuiz: document.getElementById("modeQuiz"),
+      topicFilter: document.getElementById("topicFilter"),
+      searchInput: document.getElementById("searchInput"),
+      shuffleBtn: document.getElementById("shuffleBtn"),
+      flashcardScreen: document.getElementById("flashcardScreen"),
+      quizScreen: document.getElementById("quizScreen"),
+      flashcardContent: document.getElementById("flashcardContent"),
+      quizContent: document.getElementById("quizContent"),
+      prevBtn: document.getElementById("prevBtn"),
+      nextBtn: document.getElementById("nextBtn"),
+      reviewBtn: document.getElementById("reviewBtn"),
+      knownBtn: document.getElementById("knownBtn"),
+      resetBtn: document.getElementById("resetBtn"),
+      progressText: document.getElementById("progressText"),
+      progressPct: document.getElementById("progressPct"),
+      progressBar: document.getElementById("progressBar"),
+      scoreStat: document.getElementById("scoreStat"),
+      knownStat: document.getElementById("knownStat"),
+      reviewStat: document.getElementById("reviewStat"),
+      countStat: document.getElementById("countStat"),
+      topicList: document.getElementById("topicList"),
+      jsonFileInput: document.getElementById("jsonFileInput"),
+      dropZone: document.getElementById("dropZone"),
+      toast: document.getElementById("toast")
+    };
+
+    let state = {
+      config: FALLBACK_CONFIG,
+      mode: "flashcards",
+      order: [],
+      index: 0,
+      flipped: false,
+      answered: false,
+      selectedIndex: null,
+      session: {
+        quizRight: 0,
+        quizTotal: 0
+      },
+      progress: {
+        known: {},
+        review: {},
+        quiz: {}
+      }
+    };
+
+    init();
+
+    async function init() {
+      bindEvents();
+      try {
+        const response = await fetch(CONFIG_URL, { cache: "no-store" });
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        const config = await response.json();
+        applyConfig(config, "Config JSON caricata.");
+      } catch (error) {
+        applyConfig(FALLBACK_CONFIG, "Uso fallback: carica il JSON o avvia un server locale.");
+        setStatus(false);
+        toast("Il browser potrebbe bloccare il JSON da file locale. Usa il caricamento manuale o un server locale.");
+      }
+    }
+
+    function bindEvents() {
+      els.modeFlashcards.addEventListener("click", () => setMode("flashcards"));
+      els.modeQuiz.addEventListener("click", () => setMode("quiz"));
+      els.topicFilter.addEventListener("change", rebuildOrder);
+      els.searchInput.addEventListener("input", debounce(rebuildOrder, 120));
+      els.shuffleBtn.addEventListener("click", () => {
+        shuffle(state.order);
+        state.index = 0;
+        state.flipped = false;
+        state.answered = false;
+        render();
+        toast("Ordine mescolato.");
+      });
+      els.prevBtn.addEventListener("click", prevItem);
+      els.nextBtn.addEventListener("click", nextItem);
+      els.knownBtn.addEventListener("click", () => markCurrent("known"));
+      els.reviewBtn.addEventListener("click", () => markCurrent("review"));
+      els.resetBtn.addEventListener("click", resetProgress);
+
+      els.jsonFileInput.addEventListener("change", event => {
+        const file = event.target.files?.[0];
+        if (file) loadJsonFile(file);
+      });
+
+      ["dragenter", "dragover"].forEach(type => {
+        els.dropZone.addEventListener(type, event => {
+          event.preventDefault();
+          els.dropZone.classList.add("drag");
+        });
+      });
+
+      ["dragleave", "drop"].forEach(type => {
+        els.dropZone.addEventListener(type, event => {
+          event.preventDefault();
+          els.dropZone.classList.remove("drag");
+        });
+      });
+
+      els.dropZone.addEventListener("drop", event => {
+        const file = event.dataTransfer.files?.[0];
+        if (file) loadJsonFile(file);
+      });
+
+      document.addEventListener("keydown", handleKeyboard);
+    }
+
+    function applyConfig(rawConfig, message) {
+      const config = normalizeConfig(rawConfig);
+      state.config = config;
+      state.progress = loadProgress();
+      state.session = { quizRight: 0, quizTotal: 0 };
+      state.index = 0;
+      state.flipped = false;
+      state.answered = false;
+      state.selectedIndex = null;
+
+      document.documentElement.style.setProperty("--accent", config.app.accentColor || "#6d5dfc");
+      els.appTitle.textContent = config.app.title || "NeuroQuiz";
+      els.appSubtitle.textContent = config.app.subtitle || "Flashcards e quiz a risposta multipla.";
+      document.title = `${config.app.title || "NeuroQuiz"} — ${config.app.exam || "Studio"}`;
+
+      populateTopics();
+      rebuildOrder(config.app.shuffleOnStart);
+      setStatus(true, message);
+      toast(message);
+    }
+
+    function normalizeConfig(rawConfig) {
+      const config = structuredClone(rawConfig || FALLBACK_CONFIG);
+      config.app = config.app || {};
+      config.topics = Array.isArray(config.topics) ? config.topics : [];
+      config.items = Array.isArray(config.items) ? config.items : [];
+      const topicIds = new Set(config.topics.map(topic => topic.id));
+      config.items = config.items
+        .filter(item => item && item.id && item.question)
+        .map(item => ({
+          type: "flashcard",
+          tags: [],
+          difficulty: "base",
+          ...item,
+          topicId: topicIds.has(item.topicId) ? item.topicId : (config.topics[0]?.id || "default")
+        }));
+      if (!config.topics.length) config.topics = [{ id: "default", name: "Generale", description: "Argomento generico." }];
+      return config;
+    }
+
+    function populateTopics() {
+      const current = els.topicFilter.value || "all";
+      els.topicFilter.innerHTML = `<option value="all">Tutti gli argomenti</option>`;
+      state.config.topics.forEach(topic => {
+        const option = document.createElement("option");
+        option.value = topic.id;
+        option.textContent = topic.name;
+        els.topicFilter.appendChild(option);
+      });
+      els.topicFilter.value = [...els.topicFilter.options].some(o => o.value === current) ? current : "all";
+
+      els.topicList.innerHTML = "";
+      state.config.topics.forEach(topic => {
+        const count = state.config.items.filter(item => item.topicId === topic.id).length;
+        const node = document.createElement("div");
+        node.className = "topic-item";
+        node.innerHTML = `<b>${escapeHtml(topic.name)} · ${count}</b><small>${escapeHtml(topic.description || "")}</small>`;
+        els.topicList.appendChild(node);
+      });
+    }
+
+    function filteredItems() {
+      const topic = els.topicFilter.value || "all";
+      const q = (els.searchInput.value || "").trim().toLowerCase();
+
+      return state.config.items.filter(item => {
+        if (state.mode === "quiz" && item.type !== "multiple") return false;
+        if (topic !== "all" && item.topicId !== topic) return false;
+        if (!q) return true;
+
+        const topicName = topicById(item.topicId)?.name || "";
+        const haystack = [
+          item.question,
+          item.answer,
+          item.explanation,
+          topicName,
+          item.difficulty,
+          ...(item.tags || []),
+          ...(item.options || [])
+        ].join(" ").toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    function rebuildOrder(forceShuffle = false) {
+      const items = filteredItems();
+      state.order = items.map(item => item.id);
+      if (forceShuffle === true) shuffle(state.order);
+      state.index = Math.min(state.index, Math.max(state.order.length - 1, 0));
+      state.flipped = false;
+      state.answered = false;
+      state.selectedIndex = null;
+      render();
+    }
+
+    function setMode(mode) {
+      state.mode = mode;
+      state.index = 0;
+      state.flipped = false;
+      state.answered = false;
+      state.selectedIndex = null;
+
+      els.modeFlashcards.classList.toggle("active", mode === "flashcards");
+      els.modeQuiz.classList.toggle("active", mode === "quiz");
+      els.modeFlashcards.setAttribute("aria-selected", String(mode === "flashcards"));
+      els.modeQuiz.setAttribute("aria-selected", String(mode === "quiz"));
+      els.flashcardScreen.classList.toggle("active", mode === "flashcards");
+      els.quizScreen.classList.toggle("active", mode === "quiz");
+      els.knownBtn.classList.toggle("hidden", mode !== "flashcards");
+      els.reviewBtn.classList.toggle("hidden", mode !== "flashcards");
+
+      rebuildOrder();
+    }
+
+    function render() {
+      renderProgress();
+      if (!state.order.length) {
+        renderEmpty();
+        return;
+      }
+
+      const item = currentItem();
+      if (state.mode === "flashcards") renderFlashcard(item);
+      else renderQuiz(item);
+    }
+
+    function renderEmpty() {
+      const html = `<div class="empty"><strong>Nessun elemento trovato</strong><span>Modifica filtri, ricerca o contenuto del JSON.</span></div>`;
+      els.flashcardContent.innerHTML = html;
+      els.quizContent.innerHTML = html;
+    }
+
+    function renderFlashcard(item) {
+      const topic = topicById(item.topicId);
+      const known = !!state.progress.known[item.id];
+      const review = !!state.progress.review[item.id];
+      els.flashcardContent.innerHTML = `
+        <div class="meta-row">
+          <span class="chip">${escapeHtml(topic?.name || "Generale")}</span>
+          <span class="chip difficulty-${escapeHtml(item.difficulty)}">${escapeHtml(item.difficulty)}</span>
+          ${known ? `<span class="chip">✓ la sai</span>` : ""}
+          ${review ? `<span class="chip">↻ da ripassare</span>` : ""}
+          ${(item.tags || []).map(tag => `<span class="chip">#${escapeHtml(tag)}</span>`).join("")}
+        </div>
+
+        <div class="flashcard-stage">
+          <div id="flashcard" class="flashcard ${state.flipped ? "flipped" : ""}" tabindex="0" role="button" aria-label="Clicca per girare la flashcard">
+            <div class="face front">
+              <div class="eyebrow">Domanda</div>
+              <div class="question-text">${escapeHtml(item.question)}</div>
+              <p class="explanation">Clicca la card o premi <span class="kbd">Spazio</span> per vedere la risposta.</p>
+            </div>
+            <div class="face back">
+              <div class="eyebrow">Risposta</div>
+              <div class="answer-text">${escapeHtml(answerFor(item))}</div>
+              ${item.explanation ? `<p class="explanation">${escapeHtml(item.explanation)}</p>` : ""}
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("flashcard").addEventListener("click", toggleFlip);
+    }
+
+    function renderQuiz(item) {
+      const topic = topicById(item.topicId);
+      const options = item.options || [];
+      const correctIndex = Number(item.correctIndex);
+      const canAnswer = !state.answered;
+
+      els.quizContent.innerHTML = `
+        <div class="meta-row">
+          <span class="chip">${escapeHtml(topic?.name || "Generale")}</span>
+          <span class="chip difficulty-${escapeHtml(item.difficulty)}">${escapeHtml(item.difficulty)}</span>
+          ${(item.tags || []).map(tag => `<span class="chip">#${escapeHtml(tag)}</span>`).join("")}
+        </div>
+
+        <h2 class="quiz-title">${escapeHtml(item.question)}</h2>
+        <div class="options">
+          ${options.map((option, index) => {
+            const chosen = state.selectedIndex === index;
+            const isCorrect = index === correctIndex;
+            const cls = state.answered ? (isCorrect ? "correct" : chosen ? "wrong" : "") : "";
+            return `
+              <button class="option ${cls}" type="button" data-index="${index}" ${canAnswer ? "" : "disabled"}>
+                <span class="letter">${String.fromCharCode(65 + index)}</span>
+                <span>${escapeHtml(option)}</span>
+              </button>`;
+          }).join("")}
+        </div>
+
+        <div class="feedback ${state.answered ? "show" : ""}">
+          <b>${state.selectedIndex === correctIndex ? "Corretto." : "Risposta corretta: " + escapeHtml(options[correctIndex] || item.answer || "")}</b>
+          ${item.explanation ? `<p class="explanation" style="margin-top:8px">${escapeHtml(item.explanation)}</p>` : ""}
+        </div>
+      `;
+
+      els.quizContent.querySelectorAll(".option").forEach(button => {
+        button.addEventListener("click", () => answerQuiz(Number(button.dataset.index)));
+      });
+    }
+
+    function answerQuiz(index) {
+      if (state.answered) return;
+      const item = currentItem();
+      const right = index === Number(item.correctIndex);
+      state.selectedIndex = index;
+      state.answered = true;
+      state.session.quizTotal += 1;
+      if (right) state.session.quizRight += 1;
+      state.progress.quiz[item.id] = {
+        right,
+        selectedIndex: index,
+        updatedAt: new Date().toISOString()
+      };
+      saveProgress();
+      render();
+    }
+
+    function markCurrent(kind) {
+      const item = currentItem();
+      if (!item) return;
+
+      if (kind === "known") {
+        state.progress.known[item.id] = true;
+        delete state.progress.review[item.id];
+        toast("Segnata come nota.");
+      } else {
+        state.progress.review[item.id] = true;
+        delete state.progress.known[item.id];
+        toast("Aggiunta al ripasso.");
+      }
+
+      saveProgress();
+      renderProgress();
+      renderFlashcard(item);
+    }
+
+    function currentItem() {
+      const id = state.order[state.index];
+      return state.config.items.find(item => item.id === id);
+    }
+
+    function nextItem() {
+      if (!state.order.length) return;
+      state.index = (state.index + 1) % state.order.length;
+      state.flipped = false;
+      state.answered = false;
+      state.selectedIndex = null;
+      render();
+    }
+
+    function prevItem() {
+      if (!state.order.length) return;
+      state.index = (state.index - 1 + state.order.length) % state.order.length;
+      state.flipped = false;
+      state.answered = false;
+      state.selectedIndex = null;
+      render();
+    }
+
+    function toggleFlip() {
+      if (state.mode !== "flashcards") return;
+      state.flipped = !state.flipped;
+      const card = document.getElementById("flashcard");
+      if (card) card.classList.toggle("flipped", state.flipped);
+    }
+
+    function handleKeyboard(event) {
+      if (event.target.matches("input, textarea, select")) return;
+      if (event.code === "ArrowRight") nextItem();
+      if (event.code === "ArrowLeft") prevItem();
+      if (event.code === "Space") {
+        event.preventDefault();
+        toggleFlip();
+      }
+
+      if (state.mode === "quiz" && /^[1-4]$/.test(event.key)) {
+        const index = Number(event.key) - 1;
+        const item = currentItem();
+        if (item?.options?.[index] !== undefined) answerQuiz(index);
+      }
+    }
+
+    function renderProgress() {
+      const total = state.order.length;
+      const current = total ? state.index + 1 : 0;
+      const pct = total ? Math.round((current / total) * 100) : 0;
+      els.progressText.textContent = `${current} / ${total}`;
+      els.progressPct.textContent = `${pct}%`;
+      els.progressBar.style.width = pct + "%";
+
+      const quizPct = state.session.quizTotal ? Math.round((state.session.quizRight / state.session.quizTotal) * 100) : 0;
+      els.scoreStat.textContent = quizPct + "%";
+      els.knownStat.textContent = Object.keys(state.progress.known || {}).length;
+      els.reviewStat.textContent = Object.keys(state.progress.review || {}).length;
+      els.countStat.textContent = total;
+
+      els.prevBtn.disabled = total < 2;
+      els.nextBtn.disabled = total < 2;
+    }
+
+    function topicById(id) {
+      return state.config.topics.find(topic => topic.id === id);
+    }
+
+    function answerFor(item) {
+      if (item.type === "multiple" && Array.isArray(item.options)) {
+        return item.answer || item.options[Number(item.correctIndex)] || "";
+      }
+      return item.answer || "";
+    }
+
+    function loadProgress() {
+      if (!state.config.app.persistProgress) return { known: {}, review: {}, quiz: {} };
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return { known: {}, review: {}, quiz: {} };
+        const parsed = JSON.parse(raw);
+        return {
+          known: parsed.known || {},
+          review: parsed.review || {},
+          quiz: parsed.quiz || {}
+        };
+      } catch {
+        return { known: {}, review: {}, quiz: {} };
+      }
+    }
+
+    function saveProgress() {
+      if (!state.config.app.persistProgress) return;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+    }
+
+    function resetProgress() {
+      state.progress = { known: {}, review: {}, quiz: {} };
+      state.session = { quizRight: 0, quizTotal: 0 };
+      localStorage.removeItem(STORAGE_KEY);
+      render();
+      toast("Progressi locali azzerati.");
+    }
+
+    function loadJsonFile(file) {
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result));
+          applyConfig(parsed, `JSON caricato: ${file.name}`);
+          setStatus(true, "JSON caricato manualmente.");
+        } catch (error) {
+          setStatus(false, "JSON non valido.");
+          toast("Errore: il file JSON non è valido.");
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function setStatus(ok, text) {
+      els.loadStatus.textContent = text || (ok ? "Config caricata" : "Config non caricata");
+      els.statusDot.style.background = ok ? "var(--ok)" : "var(--warning)";
+      els.statusDot.style.boxShadow = ok ? "0 0 0 5px rgba(40,209,124,.14)" : "0 0 0 5px rgba(255,209,102,.16)";
+    }
+
+    function toast(message) {
+      els.toast.textContent = message;
+      els.toast.classList.add("show");
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => els.toast.classList.remove("show"), 3200);
+    }
+
+    function shuffle(array) {
+      for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+      }
+      return array;
+    }
+
+    function debounce(fn, delay) {
+      let timer;
+      return (...args) => {
+        clearTimeout(timer);
+        timer = setTimeout(() => fn(...args), delay);
+      };
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+  </script>
+</body>
+</html>
